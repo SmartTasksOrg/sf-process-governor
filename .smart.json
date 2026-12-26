@@ -1,0 +1,12 @@
+{
+  "name": "sf-process-governor",
+  "share_mode": "public",
+  "tool": "sf-process-governor",
+  "iaiso_section": "layer0-process-mechanics",
+  "reference_language": "python",
+  "ports": ["node", "go", "java", "php", "ruby"],
+  "conformance": "ports/conformance/vectors.tsv",
+  "interop_surfaces": ["telemetry.subject", "pressure.scoring"],
+  "entrypoint": "sf-process-governor",
+  "version": "0.2.0"
+}

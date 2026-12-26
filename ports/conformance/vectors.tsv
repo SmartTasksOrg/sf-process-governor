@@ -1,0 +1,23 @@
+#WEIGHTS	error=0.3	retry=0.15	fail=0.2	oom=0.5	timeout=0.45	poll_minute=0.04	resource_over=0.4	stall_minute=0.03
+SUBJECT	sf.tel	learning	firecracker	council	agent-7	=>	sf.tel.learning.firecracker.council.agent-7
+SUBJECT	sf.tel	goal	docker	savant	goal_42	=>	sf.tel.goal.docker.savant.goal_42
+SUBJECT	sf.tel	pressure	cloud-hypervisor	skinpack	step/19	=>	sf.tel.pressure.cloud-hypervisor.skinpack.step-19
+SUBJECT	sf.tel	heal	qemu	*	>	=>	sf.tel.heal.qemu.na.na
+SUBJECT	sf.tel	endpoint	wasm	llm.endpoint	llama-skin-7b	=>	sf.tel.endpoint.wasm.llm-endpoint.llama-skin-7b
+SUBJECT	sf.tel					=>	sf.tel.na.na.na.na
+SUBJECT	sf.tel	de cision	kata!!	a..b	  spaced  	=>	sf.tel.de-cision.kata.a-b.spaced
+SUBJECT	sf.tel	learning	gVisor	Council_Pack	A7	=>	sf.tel.learning.gVisor.Council_Pack.A7
+SUBJECT	sf.tel	--kind--	__env__	pack#1	@agent@	=>	sf.tel.kind.__env__.pack-1.agent
+SUBJECT	x	k	e	p	a	=>	x.k.e.p.a
+PRESSURE	1	0	0	0	0	0.0	0.0	0.0	=>	0.300000	0.3000
+PRESSURE	0	1	0	0	0	0.0	0.0	0.0	=>	0.150000	0.1500
+PRESSURE	0	0	1	0	0	0.0	0.0	0.0	=>	0.200000	0.2000
+PRESSURE	0	0	0	1	0	0.0	0.0	0.0	=>	0.500000	0.5000
+PRESSURE	0	0	0	0	1	0.0	0.0	0.0	=>	0.450000	0.4500
+PRESSURE	0	0	0	0	0	120.0	0.0	0.0	=>	0.080000	0.0800
+PRESSURE	0	0	0	0	0	0.0	1.5	0.0	=>	0.200000	0.2000
+PRESSURE	0	0	0	0	0	0.0	0.5	0.0	=>	0.000000	0.0000
+PRESSURE	0	0	0	0	0	0.0	0.0	300.0	=>	0.150000	0.1500
+PRESSURE	2	3	1	0	0	0.0	0.0	0.0	=>	1.250000	1.0000
+PRESSURE	0	0	0	1	1	90.0	2.0	600.0	=>	1.710000	1.0000
+PRESSURE	0	0	0	0	0	0.0	0.0	0.0	=>	0.000000	0.0000

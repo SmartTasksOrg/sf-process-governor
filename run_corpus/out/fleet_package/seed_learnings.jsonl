@@ -1,0 +1,12 @@
+{"error_class": "oom", "context": "skinpack", "action": "re-run at next lower resource tier; set mem budget = measured peak", "outcome": "ok", "weight": 20.0}
+{"error_class": "oom", "context": "council", "action": "re-run at next lower resource tier; set mem budget = measured peak", "outcome": "ok", "weight": 17.0}
+{"error_class": "format", "context": "skinpack", "action": "run a 2-episode smoke; if structural, fix the data engine and skip the full run", "outcome": "ok", "weight": 60.0}
+{"error_class": "format", "context": "savant", "action": "run a 2-episode smoke; if structural, fix the data engine and skip the full run", "outcome": "ok", "weight": 65.0}
+{"error_class": "format", "context": "assembler", "action": "run a 2-episode smoke; if structural, fix the data engine and skip the full run", "outcome": "ok", "weight": 44.0}
+{"error_class": "format", "context": "council", "action": "run a 2-episode smoke; if structural, fix the data engine and skip the full run", "outcome": "ok", "weight": 44.0}
+{"error_class": "oom", "context": "savant", "action": "re-run at next lower resource tier; set mem budget = measured peak", "outcome": "ok", "weight": 20.0}
+{"error_class": "oom", "context": "assembler", "action": "re-run at next lower resource tier; set mem budget = measured peak", "outcome": "ok", "weight": 20.0}
+{"error_class": "oom", "context": "runtime", "action": "re-run at next lower resource tier; set mem budget = measured peak", "outcome": "ok", "weight": 20.0}
+{"error_class": "oom", "context": "guard", "action": "re-run at next lower resource tier; set mem budget = measured peak", "outcome": "ok", "weight": 20.0}
+{"error_class": "format", "context": "runtime", "action": "run a 2-episode smoke; if structural, fix the data engine and skip the full run", "outcome": "ok", "weight": 65.0}
+{"error_class": "format", "context": "guard", "action": "run a 2-episode smoke; if structural, fix the data engine and skip the full run", "outcome": "ok", "weight": 45.0}

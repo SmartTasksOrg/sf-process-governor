@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.class
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+.venv/
+_v*/
+ports/go/conformance
+ports/java/*.class
+/tmp/

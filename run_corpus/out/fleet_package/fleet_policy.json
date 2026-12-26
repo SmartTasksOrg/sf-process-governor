@@ -1,0 +1,87 @@
+{
+  "thresholds": {
+    "cloud-hypervisor/skinpack": 0.8,
+    "cloud-hypervisor/council": 0.8,
+    "podman/savant": 0.3,
+    "podman/assembler": 0.8,
+    "podman/council": 0.8,
+    "docker/runtime": 0.8,
+    "docker/guard": 0.8,
+    "docker/skinpack": 0.8,
+    "qemu/guard": 0.8,
+    "qemu/assembler": 0.716,
+    "qemu/savant": 0.8,
+    "qemu/council": 0.8,
+    "firecracker/council": 0.8,
+    "firecracker/runtime": 0.8,
+    "firecracker/skinpack": 0.8,
+    "firecracker/savant": 0.8,
+    "docker/council": 0.8,
+    "kata/assembler": 0.8,
+    "kata/runtime": 0.8,
+    "wasm/guard": 0.8,
+    "wasm/skinpack": 0.8,
+    "wasm/savant": 0.8,
+    "wasm/runtime": 0.8,
+    "docker/savant": 0.8,
+    "gvisor/savant": 0.3,
+    "gvisor/skinpack": 0.8,
+    "gvisor/guard": 0.8,
+    "firecracker/guard": 0.8,
+    "gvisor/runtime": 0.8,
+    "gvisor/assembler": 0.8,
+    "firecracker/assembler": 0.8,
+    "docker/assembler": 0.3,
+    "qemu/skinpack": 0.8,
+    "qemu/runtime": 0.8,
+    "kata/council": 0.8,
+    "kata/guard": 0.7,
+    "cloud-hypervisor/savant": 0.8,
+    "cloud-hypervisor/runtime": 0.8,
+    "podman/guard": 0.8,
+    "podman/runtime": 0.8,
+    "podman/skinpack": 0.8,
+    "cloud-hypervisor/assembler": 0.8,
+    "cloud-hypervisor/guard": 0.8,
+    "kata/savant": 0.8,
+    "kata/skinpack": 0.581
+  },
+  "endpoint_profiles": {
+    "llama-skin-7b": {
+      "calls": 314,
+      "error_rate": 0.497,
+      "require_smoke": true,
+      "max_concurrency": 1
+    },
+    "savant-llm": {
+      "calls": 287,
+      "error_rate": 0.209,
+      "require_smoke": true,
+      "max_concurrency": null
+    },
+    "llama-7b": {
+      "calls": 318,
+      "error_rate": 0.195,
+      "require_smoke": false,
+      "max_concurrency": null
+    },
+    "council-llm": {
+      "calls": 321,
+      "error_rate": 0.249,
+      "require_smoke": true,
+      "max_concurrency": null
+    }
+  },
+  "calibrations": {},
+  "stats": {
+    "envelopes": 21246,
+    "by_kind": {
+      "decision": 7889,
+      "goal": 7889,
+      "pressure": 3348,
+      "learning": 440,
+      "heal": 440,
+      "endpoint": 1240
+    }
+  }
+}

@@ -1,0 +1,3837 @@
+[
+  {
+    "run_id": "run-000",
+    "env_class": "cloud-hypervisor",
+    "steps": 98,
+    "cost_s": 39600.40000000001,
+    "poll_s": 12157.899999999998,
+    "wasted_s": 14694.7,
+    "by_cat": {
+      "build": {
+        "n": 11,
+        "fail": 3,
+        "cost": 2006.1999999999998
+      },
+      "inspect": {
+        "n": 16,
+        "fail": 0,
+        "cost": 81.60000000000001
+      },
+      "poll": {
+        "n": 41,
+        "fail": 0,
+        "cost": 12157.899999999998
+      },
+      "git": {
+        "n": 3,
+        "fail": 0,
+        "cost": 12.2
+      },
+      "orchestrate": {
+        "n": 7,
+        "fail": 2,
+        "cost": 22321.800000000003
+      },
+      "analyze": {
+        "n": 7,
+        "fail": 0,
+        "cost": 110.6
+      },
+      "test": {
+        "n": 8,
+        "fail": 0,
+        "cost": 586.5
+      },
+      "eval": {
+        "n": 5,
+        "fail": 3,
+        "cost": 2323.6
+      }
+    },
+    "fail_by_class": {
+      "oom": 3,
+      "timeout": 2,
+      "format": 3
+    },
+    "ep": {
+      "llama-skin-7b": {
+        "calls": 4,
+        "err": 3
+      },
+      "savant-llm": {
+        "calls": 2,
+        "err": 0
+      },
+      "llama-7b": {
+        "calls": 4,
+        "err": 1
+      },
+      "council-llm": {
+        "calls": 2,
+        "err": 1
+      }
+    }
+  },
+  {
+    "run_id": "run-001",
+    "env_class": "podman",
+    "steps": 211,
+    "cost_s": 58368.20000000001,
+    "poll_s": 16234.599999999999,
+    "wasted_s": 3114.6000000000004,
+    "by_cat": {
+      "test": {
+        "n": 27,
+        "fail": 2,
+        "cost": 1523.8999999999999
+      },
+      "build": {
+        "n": 26,
+        "fail": 5,
+        "cost": 3993.6000000000004
+      },
+      "orchestrate": {
+        "n": 6,
+        "fail": 0,
+        "cost": 27044.499999999996
+      },
+      "analyze": {
+        "n": 19,
+        "fail": 0,
+        "cost": 304.1000000000001
+      },
+      "eval": {
+        "n": 19,
+        "fail": 4,
+        "cost": 7288.800000000001
+      },
+      "poll": {
+        "n": 62,
+        "fail": 0,
+        "cost": 16234.599999999999
+      },
+      "inspect": {
+        "n": 45,
+        "fail": 1,
+        "cost": 189.39999999999998
+      },
+      "train": {
+        "n": 1,
+        "fail": 0,
+        "cost": 1760.5
+      },
+      "git": {
+        "n": 6,
+        "fail": 0,
+        "cost": 28.799999999999997
+      }
+    },
+    "fail_by_class": {
+      "format": 6,
+      "error": 1,
+      "oom": 5
+    },
+    "ep": {
+      "savant-llm": {
+        "calls": 7,
+        "err": 1
+      },
+      "llama-7b": {
+        "calls": 8,
+        "err": 1
+      },
+      "council-llm": {
+        "calls": 7,
+        "err": 2
+      },
+      "llama-skin-7b": {
+        "calls": 3,
+        "err": 0
+      }
+    }
+  },
+  {
+    "run_id": "run-002",
+    "env_class": "docker",
+    "steps": 155,
+    "cost_s": 49443.80000000001,
+    "poll_s": 12366.5,
+    "wasted_s": 9481.999999999998,
+    "by_cat": {
+      "build": {
+        "n": 21,
+        "fail": 3,
+        "cost": 2787.5999999999995
+      },
+      "eval": {
+        "n": 22,
+        "fail": 3,
+        "cost": 11717.199999999997
+      },
+      "analyze": {
+        "n": 12,
+        "fail": 0,
+        "cost": 188.70000000000002
+      },
+      "inspect": {
+        "n": 27,
+        "fail": 0,
+        "cost": 120.6
+      },
+      "test": {
+        "n": 15,
+        "fail": 1,
+        "cost": 1128.2999999999997
+      },
+      "poll": {
+        "n": 45,
+        "fail": 0,
+        "cost": 12366.5
+      },
+      "orchestrate": {
+        "n": 4,
+        "fail": 1,
+        "cost": 18323.0
+      },
+      "train": {
+        "n": 1,
+        "fail": 0,
+        "cost": 2768.0
+      },
+      "git": {
+        "n": 8,
+        "fail": 0,
+        "cost": 43.9
+      }
+    },
+    "fail_by_class": {
+      "timeout": 1,
+      "oom": 3,
+      "format": 4
+    },
+    "ep": {
+      "savant-llm": {
+        "calls": 8,
+        "err": 1
+      },
+      "llama-skin-7b": {
+        "calls": 4,
+        "err": 2
+      },
+      "council-llm": {
+        "calls": 4,
+        "err": 0
+      },
+      "llama-7b": {
+        "calls": 10,
+        "err": 1
+      }
+    }
+  },
+  {
+    "run_id": "run-003",
+    "env_class": "qemu",
+    "steps": 235,
+    "cost_s": 101403.79999999997,
+    "poll_s": 25997.499999999993,
+    "wasted_s": 25945.800000000003,
+    "by_cat": {
+      "eval": {
+        "n": 26,
+        "fail": 7,
+        "cost": 12057.699999999999
+      },
+      "poll": {
+        "n": 84,
+        "fail": 0,
+        "cost": 25997.499999999993
+      },
+      "inspect": {
+        "n": 34,
+        "fail": 0,
+        "cost": 173.0
+      },
+      "test": {
+        "n": 22,
+        "fail": 1,
+        "cost": 1608.8
+      },
+      "train": {
+        "n": 6,
+        "fail": 1,
+        "cost": 16194.6
+      },
+      "analyze": {
+        "n": 18,
+        "fail": 0,
+        "cost": 314.4
+      },
+      "build": {
+        "n": 21,
+        "fail": 1,
+        "cost": 3095.699999999999
+      },
+      "git": {
+        "n": 15,
+        "fail": 0,
+        "cost": 90.50000000000001
+      },
+      "orchestrate": {
+        "n": 9,
+        "fail": 3,
+        "cost": 41871.6
+      }
+    },
+    "fail_by_class": {
+      "format": 8,
+      "oom": 2,
+      "timeout": 3
+    },
+    "ep": {
+      "llama-skin-7b": {
+        "calls": 10,
+        "err": 5
+      },
+      "council-llm": {
+        "calls": 9,
+        "err": 1
+      },
+      "savant-llm": {
+        "calls": 8,
+        "err": 2
+      },
+      "llama-7b": {
+        "calls": 8,
+        "err": 2
+      }
+    }
+  },
+  {
+    "run_id": "run-004",
+    "env_class": "firecracker",
+    "steps": 155,
+    "cost_s": 50966.900000000016,
+    "poll_s": 13299.700000000003,
+    "wasted_s": 4296.1,
+    "by_cat": {
+      "build": {
+        "n": 26,
+        "fail": 4,
+        "cost": 4450.4
+      },
+      "poll": {
+        "n": 43,
+        "fail": 0,
+        "cost": 13299.700000000003
+      },
+      "eval": {
+        "n": 21,
+        "fail": 7,
+        "cost": 9406.8
+      },
+      "inspect": {
+        "n": 23,
+        "fail": 0,
+        "cost": 84.49999999999997
+      },
+      "test": {
+        "n": 18,
+        "fail": 0,
+        "cost": 1157.1999999999998
+      },
+      "analyze": {
+        "n": 8,
+        "fail": 1,
+        "cost": 131.9
+      },
+      "git": {
+        "n": 12,
+        "fail": 1,
+        "cost": 62.99999999999999
+      },
+      "orchestrate": {
+        "n": 4,
+        "fail": 0,
+        "cost": 22373.4
+      }
+    },
+    "fail_by_class": {
+      "format": 7,
+      "error": 2,
+      "oom": 4
+    },
+    "ep": {
+      "llama-skin-7b": {
+        "calls": 6,
+        "err": 2
+      },
+      "council-llm": {
+        "calls": 1,
+        "err": 1
+      },
+      "llama-7b": {
+        "calls": 10,
+        "err": 2
+      },
+      "savant-llm": {
+        "calls": 8,
+        "err": 2
+      }
+    }
+  },
+  {
+    "run_id": "run-005",
+    "env_class": "docker",
+    "steps": 106,
+    "cost_s": 39009.90000000001,
+    "poll_s": 12833.800000000001,
+    "wasted_s": 2712.2,
+    "by_cat": {
+      "poll": {
+        "n": 38,
+        "fail": 0,
+        "cost": 12833.800000000001
+      },
+      "analyze": {
+        "n": 7,
+        "fail": 0,
+        "cost": 90.0
+      },
+      "eval": {
+        "n": 11,
+        "fail": 4,
+        "cost": 6025.9000000000015
+      },
+      "build": {
+        "n": 10,
+        "fail": 0,
+        "cost": 1312.3000000000002
+      },
+      "inspect": {
+        "n": 24,
+        "fail": 0,
+        "cost": 107.6
+      },
+      "test": {
+        "n": 6,
+        "fail": 0,
+        "cost": 403.90000000000003
+      },
+      "git": {
+        "n": 4,
+        "fail": 0,
+        "cost": 24.0
+      },
+      "orchestrate": {
+        "n": 4,
+        "fail": 0,
+        "cost": 15869.400000000001
+      },
+      "train": {
+        "n": 2,
+        "fail": 0,
+        "cost": 2343.0
+      }
+    },
+    "fail_by_class": {
+      "format": 4
+    },
+    "ep": {
+      "llama-7b": {
+        "calls": 4,
+        "err": 0
+      },
+      "llama-skin-7b": {
+        "calls": 4,
+        "err": 2
+      },
+      "council-llm": {
+        "calls": 5,
+        "err": 2
+      },
+      "savant-llm": {
+        "calls": 2,
+        "err": 0
+      }
+    }
+  },
+  {
+    "run_id": "run-006",
+    "env_class": "kata",
+    "steps": 136,
+    "cost_s": 46749.90000000001,
+    "poll_s": 12168.8,
+    "wasted_s": 4969.9,
+    "by_cat": {
+      "inspect": {
+        "n": 30,
+        "fail": 0,
+        "cost": 131.5
+      },
+      "test": {
+        "n": 9,
+        "fail": 0,
+        "cost": 627.3
+      },
+      "poll": {
+        "n": 38,
+        "fail": 0,
+        "cost": 12168.8
+      },
+      "build": {
+        "n": 22,
+        "fail": 0,
+        "cost": 4007.9999999999995
+      },
+      "analyze": {
+        "n": 6,
+        "fail": 0,
+        "cost": 107.50000000000001
+      },
+      "git": {
+        "n": 7,
+        "fail": 0,
+        "cost": 38.1
+      },
+      "eval": {
+        "n": 20,
+        "fail": 8,
+        "cost": 10566.1
+      },
+      "orchestrate": {
+        "n": 4,
+        "fail": 0,
+        "cost": 19102.6
+      }
+    },
+    "fail_by_class": {
+      "format": 8
+    },
+    "ep": {
+      "savant-llm": {
+        "calls": 8,
+        "err": 3
+      },
+      "council-llm": {
+        "calls": 8,
+        "err": 2
+      },
+      "llama-skin-7b": {
+        "calls": 6,
+        "err": 2
+      },
+      "llama-7b": {
+        "calls": 2,
+        "err": 1
+      }
+    }
+  },
+  {
+    "run_id": "run-007",
+    "env_class": "wasm",
+    "steps": 173,
+    "cost_s": 42416.30000000002,
+    "poll_s": 18005.000000000004,
+    "wasted_s": 3112.0,
+    "by_cat": {
+      "analyze": {
+        "n": 16,
+        "fail": 0,
+        "cost": 292.7
+      },
+      "git": {
+        "n": 8,
+        "fail": 0,
+        "cost": 38.2
+      },
+      "poll": {
+        "n": 62,
+        "fail": 0,
+        "cost": 18005.000000000004
+      },
+      "eval": {
+        "n": 20,
+        "fail": 5,
+        "cost": 10829.8
+      },
+      "test": {
+        "n": 16,
+        "fail": 0,
+        "cost": 975.5
+      },
+      "inspect": {
+        "n": 32,
+        "fail": 0,
+        "cost": 145.60000000000002
+      },
+      "build": {
+        "n": 15,
+        "fail": 2,
+        "cost": 2028.3000000000002
+      },
+      "train": {
+        "n": 1,
+        "fail": 0,
+        "cost": 1344.5
+      },
+      "orchestrate": {
+        "n": 3,
+        "fail": 0,
+        "cost": 8756.7
+      }
+    },
+    "fail_by_class": {
+      "format": 5,
+      "oom": 2
+    },
+    "ep": {
+      "llama-skin-7b": {
+        "calls": 5,
+        "err": 3
+      },
+      "savant-llm": {
+        "calls": 6,
+        "err": 0
+      },
+      "council-llm": {
+        "calls": 8,
+        "err": 1
+      },
+      "llama-7b": {
+        "calls": 4,
+        "err": 1
+      }
+    }
+  },
+  {
+    "run_id": "run-008",
+    "env_class": "docker",
+    "steps": 215,
+    "cost_s": 112043.99999999994,
+    "poll_s": 20766.600000000002,
+    "wasted_s": 32126.4,
+    "by_cat": {
+      "poll": {
+        "n": 62,
+        "fail": 0,
+        "cost": 20766.600000000002
+      },
+      "orchestrate": {
+        "n": 13,
+        "fail": 4,
+        "cost": 65271.3
+      },
+      "inspect": {
+        "n": 45,
+        "fail": 0,
+        "cost": 178.39999999999995
+      },
+      "test": {
+        "n": 13,
+        "fail": 0,
+        "cost": 805.2
+      },
+      "eval": {
+        "n": 29,
+        "fail": 9,
+        "cost": 14623.8
+      },
+      "build": {
+        "n": 19,
+        "fail": 2,
+        "cost": 2622.1
+      },
+      "git": {
+        "n": 13,
+        "fail": 0,
+        "cost": 58.50000000000001
+      },
+      "analyze": {
+        "n": 17,
+        "fail": 2,
+        "cost": 255.79999999999998
+      },
+      "train": {
+        "n": 4,
+        "fail": 0,
+        "cost": 7462.3
+      }
+    },
+    "fail_by_class": {
+      "format": 9,
+      "oom": 2,
+      "error": 2,
+      "timeout": 4
+    },
+    "ep": {
+      "council-llm": {
+        "calls": 8,
+        "err": 3
+      },
+      "savant-llm": {
+        "calls": 11,
+        "err": 3
+      },
+      "llama-7b": {
+        "calls": 12,
+        "err": 1
+      },
+      "llama-skin-7b": {
+        "calls": 11,
+        "err": 6
+      }
+    }
+  },
+  {
+    "run_id": "run-009",
+    "env_class": "gvisor",
+    "steps": 99,
+    "cost_s": 29454.900000000005,
+    "poll_s": 9880.6,
+    "wasted_s": 2743.4,
+    "by_cat": {
+      "inspect": {
+        "n": 20,
+        "fail": 0,
+        "cost": 85.20000000000002
+      },
+      "poll": {
+        "n": 30,
+        "fail": 0,
+        "cost": 9880.6
+      },
+      "test": {
+        "n": 9,
+        "fail": 0,
+        "cost": 627.7
+      },
+      "git": {
+        "n": 5,
+        "fail": 0,
+        "cost": 24.8
+      },
+      "eval": {
+        "n": 13,
+        "fail": 5,
+        "cost": 5079.2
+      },
+      "build": {
+        "n": 9,
+        "fail": 2,
+        "cost": 1581.3
+      },
+      "train": {
+        "n": 2,
+        "fail": 0,
+        "cost": 4936.8
+      },
+      "analyze": {
+        "n": 9,
+        "fail": 0,
+        "cost": 114.5
+      },
+      "orchestrate": {
+        "n": 2,
+        "fail": 0,
+        "cost": 7124.8
+      }
+    },
+    "fail_by_class": {
+      "format": 5,
+      "oom": 2
+    },
+    "ep": {
+      "llama-skin-7b": {
+        "calls": 3,
+        "err": 2
+      },
+      "savant-llm": {
+        "calls": 4,
+        "err": 1
+      },
+      "llama-7b": {
+        "calls": 6,
+        "err": 2
+      },
+      "council-llm": {
+        "calls": 2,
+        "err": 0
+      }
+    }
+  },
+  {
+    "run_id": "run-010",
+    "env_class": "firecracker",
+    "steps": 225,
+    "cost_s": 101027.39999999998,
+    "poll_s": 18909.999999999993,
+    "wasted_s": 33752.49999999999,
+    "by_cat": {
+      "inspect": {
+        "n": 28,
+        "fail": 0,
+        "cost": 131.3
+      },
+      "build": {
+        "n": 36,
+        "fail": 3,
+        "cost": 6348.8
+      },
+      "analyze": {
+        "n": 25,
+        "fail": 0,
+        "cost": 317.3
+      },
+      "poll": {
+        "n": 66,
+        "fail": 0,
+        "cost": 18909.999999999993
+      },
+      "git": {
+        "n": 11,
+        "fail": 0,
+        "cost": 52.2
+      },
+      "eval": {
+        "n": 21,
+        "fail": 12,
+        "cost": 10748.6
+      },
+      "train": {
+        "n": 2,
+        "fail": 0,
+        "cost": 3007.7000000000003
+      },
+      "test": {
+        "n": 21,
+        "fail": 3,
+        "cost": 1507.8
+      },
+      "orchestrate": {
+        "n": 15,
+        "fail": 4,
+        "cost": 60003.700000000004
+      }
+    },
+    "fail_by_class": {
+      "format": 15,
+      "timeout": 4,
+      "oom": 3
+    },
+    "ep": {
+      "savant-llm": {
+        "calls": 6,
+        "err": 1
+      },
+      "llama-7b": {
+        "calls": 7,
+        "err": 1
+      },
+      "council-llm": {
+        "calls": 11,
+        "err": 6
+      },
+      "llama-skin-7b": {
+        "calls": 12,
+        "err": 8
+      }
+    }
+  },
+  {
+    "run_id": "run-011",
+    "env_class": "gvisor",
+    "steps": 201,
+    "cost_s": 83413.70000000004,
+    "poll_s": 21416.5,
+    "wasted_s": 15491.9,
+    "by_cat": {
+      "git": {
+        "n": 15,
+        "fail": 0,
+        "cost": 100.4
+      },
+      "eval": {
+        "n": 20,
+        "fail": 6,
+        "cost": 9382.900000000001
+      },
+      "poll": {
+        "n": 65,
+        "fail": 0,
+        "cost": 21416.5
+      },
+      "orchestrate": {
+        "n": 10,
+        "fail": 2,
+        "cost": 47135.399999999994
+      },
+      "inspect": {
+        "n": 40,
+        "fail": 0,
+        "cost": 171.9
+      },
+      "test": {
+        "n": 19,
+        "fail": 0,
+        "cost": 1143.3999999999999
+      },
+      "analyze": {
+        "n": 18,
+        "fail": 0,
+        "cost": 305.90000000000003
+      },
+      "build": {
+        "n": 13,
+        "fail": 1,
+        "cost": 1785.8999999999999
+      },
+      "train": {
+        "n": 1,
+        "fail": 0,
+        "cost": 1971.4
+      }
+    },
+    "fail_by_class": {
+      "timeout": 2,
+      "format": 6,
+      "oom": 1
+    },
+    "ep": {
+      "llama-7b": {
+        "calls": 10,
+        "err": 2
+      },
+      "llama-skin-7b": {
+        "calls": 8,
+        "err": 3
+      },
+      "council-llm": {
+        "calls": 5,
+        "err": 2
+      },
+      "savant-llm": {
+        "calls": 7,
+        "err": 1
+      }
+    }
+  },
+  {
+    "run_id": "run-012",
+    "env_class": "firecracker",
+    "steps": 120,
+    "cost_s": 34328.499999999985,
+    "poll_s": 12557.4,
+    "wasted_s": 2522.5,
+    "by_cat": {
+      "poll": {
+        "n": 37,
+        "fail": 0,
+        "cost": 12557.4
+      },
+      "build": {
+        "n": 16,
+        "fail": 3,
+        "cost": 2648.2
+      },
+      "inspect": {
+        "n": 22,
+        "fail": 0,
+        "cost": 96.6
+      },
+      "orchestrate": {
+        "n": 4,
+        "fail": 0,
+        "cost": 8519.800000000001
+      },
+      "eval": {
+        "n": 15,
+        "fail": 4,
+        "cost": 6618.2
+      },
+      "analyze": {
+        "n": 10,
+        "fail": 0,
+        "cost": 153.39999999999998
+      },
+      "test": {
+        "n": 10,
+        "fail": 1,
+        "cost": 673.2
+      },
+      "git": {
+        "n": 5,
+        "fail": 0,
+        "cost": 20.2
+      },
+      "train": {
+        "n": 1,
+        "fail": 0,
+        "cost": 3041.5
+      }
+    },
+    "fail_by_class": {
+      "format": 5,
+      "oom": 3
+    },
+    "ep": {
+      "savant-llm": {
+        "calls": 4,
+        "err": 1
+      },
+      "llama-skin-7b": {
+        "calls": 5,
+        "err": 3
+      },
+      "council-llm": {
+        "calls": 5,
+        "err": 0
+      },
+      "llama-7b": {
+        "calls": 5,
+        "err": 0
+      }
+    }
+  },
+  {
+    "run_id": "run-013",
+    "env_class": "firecracker",
+    "steps": 219,
+    "cost_s": 77928.09999999996,
+    "poll_s": 18188.80000000001,
+    "wasted_s": 22378.5,
+    "by_cat": {
+      "inspect": {
+        "n": 45,
+        "fail": 0,
+        "cost": 223.29999999999998
+      },
+      "eval": {
+        "n": 24,
+        "fail": 11,
+        "cost": 10719.9
+      },
+      "git": {
+        "n": 15,
+        "fail": 0,
+        "cost": 72.99999999999999
+      },
+      "test": {
+        "n": 28,
+        "fail": 2,
+        "cost": 1944.2
+      },
+      "poll": {
+        "n": 54,
+        "fail": 0,
+        "cost": 18188.80000000001
+      },
+      "build": {
+        "n": 24,
+        "fail": 4,
+        "cost": 4221.200000000001
+      },
+      "orchestrate": {
+        "n": 9,
+        "fail": 2,
+        "cost": 37283.5
+      },
+      "analyze": {
+        "n": 18,
+        "fail": 0,
+        "cost": 267.3
+      },
+      "train": {
+        "n": 2,
+        "fail": 1,
+        "cost": 5006.9
+      }
+    },
+    "fail_by_class": {
+      "format": 13,
+      "oom": 5,
+      "timeout": 2
+    },
+    "ep": {
+      "llama-7b": {
+        "calls": 4,
+        "err": 1
+      },
+      "council-llm": {
+        "calls": 8,
+        "err": 2
+      },
+      "savant-llm": {
+        "calls": 9,
+        "err": 2
+      },
+      "llama-skin-7b": {
+        "calls": 12,
+        "err": 8
+      }
+    }
+  },
+  {
+    "run_id": "run-014",
+    "env_class": "docker",
+    "steps": 127,
+    "cost_s": 62188.09999999998,
+    "poll_s": 12627.600000000004,
+    "wasted_s": 11537.8,
+    "by_cat": {
+      "orchestrate": {
+        "n": 6,
+        "fail": 1,
+        "cost": 31696.699999999997
+      },
+      "analyze": {
+        "n": 12,
+        "fail": 0,
+        "cost": 249.10000000000002
+      },
+      "build": {
+        "n": 18,
+        "fail": 5,
+        "cost": 2478.7
+      },
+      "poll": {
+        "n": 42,
+        "fail": 0,
+        "cost": 12627.600000000004
+      },
+      "eval": {
+        "n": 17,
+        "fail": 8,
+        "cost": 8139.200000000001
+      },
+      "test": {
+        "n": 8,
+        "fail": 1,
+        "cost": 388.6
+      },
+      "git": {
+        "n": 7,
+        "fail": 1,
+        "cost": 43.7
+      },
+      "inspect": {
+        "n": 14,
+        "fail": 0,
+        "cost": 62.50000000000001
+      },
+      "train": {
+        "n": 3,
+        "fail": 0,
+        "cost": 6502.0
+      }
+    },
+    "fail_by_class": {
+      "timeout": 1,
+      "format": 9,
+      "oom": 5,
+      "error": 1
+    },
+    "ep": {
+      "council-llm": {
+        "calls": 5,
+        "err": 1
+      },
+      "llama-skin-7b": {
+        "calls": 8,
+        "err": 5
+      },
+      "savant-llm": {
+        "calls": 4,
+        "err": 1
+      },
+      "llama-7b": {
+        "calls": 6,
+        "err": 2
+      }
+    }
+  },
+  {
+    "run_id": "run-015",
+    "env_class": "docker",
+    "steps": 125,
+    "cost_s": 50170.80000000002,
+    "poll_s": 9567.100000000002,
+    "wasted_s": 15458.0,
+    "by_cat": {
+      "poll": {
+        "n": 34,
+        "fail": 0,
+        "cost": 9567.100000000002
+      },
+      "eval": {
+        "n": 18,
+        "fail": 5,
+        "cost": 8231.699999999999
+      },
+      "analyze": {
+        "n": 8,
+        "fail": 1,
+        "cost": 138.8
+      },
+      "orchestrate": {
+        "n": 5,
+        "fail": 2,
+        "cost": 21195.4
+      },
+      "inspect": {
+        "n": 25,
+        "fail": 1,
+        "cost": 118.7
+      },
+      "build": {
+        "n": 14,
+        "fail": 0,
+        "cost": 2070.0
+      },
+      "test": {
+        "n": 11,
+        "fail": 1,
+        "cost": 584.3
+      },
+      "git": {
+        "n": 5,
+        "fail": 0,
+        "cost": 30.1
+      },
+      "train": {
+        "n": 5,
+        "fail": 0,
+        "cost": 8234.699999999999
+      }
+    },
+    "fail_by_class": {
+      "timeout": 2,
+      "format": 6,
+      "error": 2
+    },
+    "ep": {
+      "savant-llm": {
+        "calls": 5,
+        "err": 2
+      },
+      "llama-skin-7b": {
+        "calls": 8,
+        "err": 4
+      },
+      "council-llm": {
+        "calls": 7,
+        "err": 1
+      },
+      "llama-7b": {
+        "calls": 3,
+        "err": 0
+      }
+    }
+  },
+  {
+    "run_id": "run-016",
+    "env_class": "gvisor",
+    "steps": 154,
+    "cost_s": 56470.1,
+    "poll_s": 15138.999999999998,
+    "wasted_s": 9876.6,
+    "by_cat": {
+      "poll": {
+        "n": 47,
+        "fail": 0,
+        "cost": 15138.999999999998
+      },
+      "git": {
+        "n": 12,
+        "fail": 0,
+        "cost": 73.5
+      },
+      "analyze": {
+        "n": 9,
+        "fail": 0,
+        "cost": 115.2
+      },
+      "orchestrate": {
+        "n": 6,
+        "fail": 1,
+        "cost": 21156.3
+      },
+      "test": {
+        "n": 17,
+        "fail": 0,
+        "cost": 1078.6
+      },
+      "train": {
+        "n": 4,
+        "fail": 0,
+        "cost": 8880.7
+      },
+      "inspect": {
+        "n": 24,
+        "fail": 0,
+        "cost": 121.4
+      },
+      "eval": {
+        "n": 12,
+        "fail": 5,
+        "cost": 6715.300000000001
+      },
+      "build": {
+        "n": 23,
+        "fail": 3,
+        "cost": 3190.1
+      }
+    },
+    "fail_by_class": {
+      "timeout": 1,
+      "format": 5,
+      "oom": 3
+    },
+    "ep": {
+      "llama-skin-7b": {
+        "calls": 6,
+        "err": 4
+      },
+      "council-llm": {
+        "calls": 6,
+        "err": 2
+      },
+      "savant-llm": {
+        "calls": 3,
+        "err": 0
+      },
+      "llama-7b": {
+        "calls": 3,
+        "err": 0
+      }
+    }
+  },
+  {
+    "run_id": "run-017",
+    "env_class": "qemu",
+    "steps": 115,
+    "cost_s": 35285.59999999999,
+    "poll_s": 13223.600000000004,
+    "wasted_s": 5959.5,
+    "by_cat": {
+      "inspect": {
+        "n": 19,
+        "fail": 1,
+        "cost": 70.6
+      },
+      "build": {
+        "n": 14,
+        "fail": 1,
+        "cost": 2462.6
+      },
+      "poll": {
+        "n": 35,
+        "fail": 0,
+        "cost": 13223.600000000004
+      },
+      "test": {
+        "n": 10,
+        "fail": 0,
+        "cost": 657.1999999999999
+      },
+      "eval": {
+        "n": 19,
+        "fail": 6,
+        "cost": 8410.199999999999
+      },
+      "orchestrate": {
+        "n": 3,
+        "fail": 0,
+        "cost": 7926.799999999999
+      },
+      "git": {
+        "n": 7,
+        "fail": 1,
+        "cost": 43.800000000000004
+      },
+      "analyze": {
+        "n": 7,
+        "fail": 0,
+        "cost": 119.29999999999998
+      },
+      "train": {
+        "n": 1,
+        "fail": 1,
+        "cost": 2371.5
+      }
+    },
+    "fail_by_class": {
+      "format": 6,
+      "oom": 2,
+      "error": 2
+    },
+    "ep": {
+      "llama-skin-7b": {
+        "calls": 8,
+        "err": 4
+      },
+      "llama-7b": {
+        "calls": 4,
+        "err": 0
+      },
+      "council-llm": {
+        "calls": 7,
+        "err": 1
+      },
+      "savant-llm": {
+        "calls": 3,
+        "err": 1
+      }
+    }
+  },
+  {
+    "run_id": "run-018",
+    "env_class": "firecracker",
+    "steps": 109,
+    "cost_s": 43639.10000000001,
+    "poll_s": 12456.599999999999,
+    "wasted_s": 7597.0,
+    "by_cat": {
+      "inspect": {
+        "n": 18,
+        "fail": 0,
+        "cost": 80.30000000000001
+      },
+      "orchestrate": {
+        "n": 6,
+        "fail": 1,
+        "cost": 16523.1
+      },
+      "build": {
+        "n": 15,
+        "fail": 1,
+        "cost": 2893.0
+      },
+      "analyze": {
+        "n": 9,
+        "fail": 0,
+        "cost": 103.8
+      },
+      "poll": {
+        "n": 41,
+        "fail": 0,
+        "cost": 12456.599999999999
+      },
+      "eval": {
+        "n": 6,
+        "fail": 1,
+        "cost": 2527.3999999999996
+      },
+      "test": {
+        "n": 7,
+        "fail": 0,
+        "cost": 433.4
+      },
+      "git": {
+        "n": 2,
+        "fail": 0,
+        "cost": 13.2
+      },
+      "train": {
+        "n": 5,
+        "fail": 0,
+        "cost": 8608.300000000001
+      }
+    },
+    "fail_by_class": {
+      "format": 1,
+      "timeout": 1,
+      "oom": 1
+    },
+    "ep": {
+      "savant-llm": {
+        "calls": 2,
+        "err": 0
+      },
+      "council-llm": {
+        "calls": 6,
+        "err": 2
+      },
+      "llama-7b": {
+        "calls": 2,
+        "err": 0
+      },
+      "llama-skin-7b": {
+        "calls": 2,
+        "err": 0
+      }
+    }
+  },
+  {
+    "run_id": "run-019",
+    "env_class": "kata",
+    "steps": 197,
+    "cost_s": 80907.20000000003,
+    "poll_s": 14805.699999999999,
+    "wasted_s": 11241.4,
+    "by_cat": {
+      "build": {
+        "n": 26,
+        "fail": 3,
+        "cost": 3859.3
+      },
+      "poll": {
+        "n": 48,
+        "fail": 0,
+        "cost": 14805.699999999999
+      },
+      "git": {
+        "n": 15,
+        "fail": 0,
+        "cost": 86.60000000000001
+      },
+      "orchestrate": {
+        "n": 8,
+        "fail": 1,
+        "cost": 38661.3
+      },
+      "analyze": {
+        "n": 21,
+        "fail": 2,
+        "cost": 341.6
+      },
+      "eval": {
+        "n": 29,
+        "fail": 10,
+        "cost": 14045.599999999999
+      },
+      "inspect": {
+        "n": 32,
+        "fail": 1,
+        "cost": 155.0
+      },
+      "test": {
+        "n": 14,
+        "fail": 0,
+        "cost": 829.2
+      },
+      "train": {
+        "n": 4,
+        "fail": 0,
+        "cost": 8122.9
+      }
+    },
+    "fail_by_class": {
+      "oom": 3,
+      "error": 3,
+      "format": 10,
+      "timeout": 1
+    },
+    "ep": {
+      "llama-7b": {
+        "calls": 12,
+        "err": 3
+      },
+      "council-llm": {
+        "calls": 11,
+        "err": 3
+      },
+      "savant-llm": {
+        "calls": 7,
+        "err": 2
+      },
+      "llama-skin-7b": {
+        "calls": 7,
+        "err": 3
+      }
+    }
+  },
+  {
+    "run_id": "run-020",
+    "env_class": "firecracker",
+    "steps": 185,
+    "cost_s": 104461.19999999994,
+    "poll_s": 21387.699999999997,
+    "wasted_s": 35734.5,
+    "by_cat": {
+      "inspect": {
+        "n": 33,
+        "fail": 1,
+        "cost": 143.20000000000002
+      },
+      "build": {
+        "n": 22,
+        "fail": 1,
+        "cost": 3462.3
+      },
+      "poll": {
+        "n": 66,
+        "fail": 0,
+        "cost": 21387.699999999997
+      },
+      "test": {
+        "n": 8,
+        "fail": 0,
+        "cost": 620.3
+      },
+      "orchestrate": {
+        "n": 14,
+        "fail": 5,
+        "cost": 69194.0
+      },
+      "analyze": {
+        "n": 16,
+        "fail": 0,
+        "cost": 283.8999999999999
+      },
+      "eval": {
+        "n": 21,
+        "fail": 6,
+        "cost": 9328.7
+      },
+      "git": {
+        "n": 5,
+        "fail": 0,
+        "cost": 41.099999999999994
+      }
+    },
+    "fail_by_class": {
+      "format": 6,
+      "error": 1,
+      "timeout": 5,
+      "oom": 1
+    },
+    "ep": {
+      "savant-llm": {
+        "calls": 7,
+        "err": 1
+      },
+      "council-llm": {
+        "calls": 5,
+        "err": 1
+      },
+      "llama-7b": {
+        "calls": 11,
+        "err": 1
+      },
+      "llama-skin-7b": {
+        "calls": 12,
+        "err": 8
+      }
+    }
+  },
+  {
+    "run_id": "run-021",
+    "env_class": "cloud-hypervisor",
+    "steps": 154,
+    "cost_s": 68599.70000000003,
+    "poll_s": 17655.399999999998,
+    "wasted_s": 16628.199999999997,
+    "by_cat": {
+      "inspect": {
+        "n": 25,
+        "fail": 1,
+        "cost": 103.29999999999998
+      },
+      "build": {
+        "n": 19,
+        "fail": 1,
+        "cost": 3429.8999999999996
+      },
+      "eval": {
+        "n": 18,
+        "fail": 5,
+        "cost": 10142.2
+      },
+      "analyze": {
+        "n": 16,
+        "fail": 0,
+        "cost": 235.2
+      },
+      "poll": {
+        "n": 48,
+        "fail": 0,
+        "cost": 17655.399999999998
+      },
+      "test": {
+        "n": 12,
+        "fail": 0,
+        "cost": 644.0
+      },
+      "orchestrate": {
+        "n": 9,
+        "fail": 2,
+        "cost": 36365.0
+      },
+      "git": {
+        "n": 7,
+        "fail": 0,
+        "cost": 24.7
+      }
+    },
+    "fail_by_class": {
+      "format": 5,
+      "error": 1,
+      "timeout": 2,
+      "oom": 1
+    },
+    "ep": {
+      "council-llm": {
+        "calls": 9,
+        "err": 1
+      },
+      "llama-7b": {
+        "calls": 8,
+        "err": 3
+      },
+      "llama-skin-7b": {
+        "calls": 5,
+        "err": 1
+      },
+      "savant-llm": {
+        "calls": 5,
+        "err": 2
+      }
+    }
+  },
+  {
+    "run_id": "run-022",
+    "env_class": "gvisor",
+    "steps": 179,
+    "cost_s": 83860.80000000005,
+    "poll_s": 15803.499999999996,
+    "wasted_s": 18264.9,
+    "by_cat": {
+      "eval": {
+        "n": 30,
+        "fail": 9,
+        "cost": 14675.099999999993
+      },
+      "test": {
+        "n": 21,
+        "fail": 2,
+        "cost": 1349.5
+      },
+      "build": {
+        "n": 18,
+        "fail": 2,
+        "cost": 3131.500000000001
+      },
+      "inspect": {
+        "n": 18,
+        "fail": 0,
+        "cost": 87.39999999999999
+      },
+      "poll": {
+        "n": 52,
+        "fail": 0,
+        "cost": 15803.499999999996
+      },
+      "train": {
+        "n": 4,
+        "fail": 0,
+        "cost": 10024.1
+      },
+      "analyze": {
+        "n": 22,
+        "fail": 0,
+        "cost": 367.00000000000006
+      },
+      "git": {
+        "n": 6,
+        "fail": 0,
+        "cost": 28.9
+      },
+      "orchestrate": {
+        "n": 8,
+        "fail": 2,
+        "cost": 38393.799999999996
+      }
+    },
+    "fail_by_class": {
+      "format": 11,
+      "oom": 2,
+      "timeout": 2
+    },
+    "ep": {
+      "llama-skin-7b": {
+        "calls": 9,
+        "err": 4
+      },
+      "council-llm": {
+        "calls": 14,
+        "err": 3
+      },
+      "llama-7b": {
+        "calls": 6,
+        "err": 1
+      },
+      "savant-llm": {
+        "calls": 9,
+        "err": 3
+      }
+    }
+  },
+  {
+    "run_id": "run-023",
+    "env_class": "gvisor",
+    "steps": 96,
+    "cost_s": 34758.0,
+    "poll_s": 9343.4,
+    "wasted_s": 1442.6,
+    "by_cat": {
+      "orchestrate": {
+        "n": 4,
+        "fail": 0,
+        "cost": 13532.099999999999
+      },
+      "test": {
+        "n": 11,
+        "fail": 0,
+        "cost": 656.8
+      },
+      "poll": {
+        "n": 31,
+        "fail": 0,
+        "cost": 9343.4
+      },
+      "inspect": {
+        "n": 14,
+        "fail": 1,
+        "cost": 65.9
+      },
+      "analyze": {
+        "n": 6,
+        "fail": 0,
+        "cost": 89.10000000000001
+      },
+      "eval": {
+        "n": 15,
+        "fail": 3,
+        "cost": 7207.0
+      },
+      "git": {
+        "n": 2,
+        "fail": 0,
+        "cost": 13.7
+      },
+      "build": {
+        "n": 12,
+        "fail": 2,
+        "cost": 2169.6
+      },
+      "train": {
+        "n": 1,
+        "fail": 0,
+        "cost": 1680.4
+      }
+    },
+    "fail_by_class": {
+      "error": 1,
+      "oom": 2,
+      "format": 3
+    },
+    "ep": {
+      "savant-llm": {
+        "calls": 5,
+        "err": 0
+      },
+      "council-llm": {
+        "calls": 8,
+        "err": 1
+      },
+      "llama-skin-7b": {
+        "calls": 3,
+        "err": 2
+      },
+      "llama-7b": {
+        "calls": 3,
+        "err": 0
+      }
+    }
+  },
+  {
+    "run_id": "run-024",
+    "env_class": "docker",
+    "steps": 88,
+    "cost_s": 38331.400000000016,
+    "poll_s": 9066.3,
+    "wasted_s": 8372.5,
+    "by_cat": {
+      "poll": {
+        "n": 28,
+        "fail": 0,
+        "cost": 9066.3
+      },
+      "build": {
+        "n": 14,
+        "fail": 1,
+        "cost": 2456.2999999999997
+      },
+      "eval": {
+        "n": 12,
+        "fail": 1,
+        "cost": 5160.799999999999
+      },
+      "orchestrate": {
+        "n": 5,
+        "fail": 1,
+        "cost": 19646.7
+      },
+      "inspect": {
+        "n": 9,
+        "fail": 0,
+        "cost": 45.6
+      },
+      "analyze": {
+        "n": 9,
+        "fail": 0,
+        "cost": 185.9
+      },
+      "test": {
+        "n": 8,
+        "fail": 0,
+        "cost": 597.5999999999999
+      },
+      "git": {
+        "n": 2,
+        "fail": 0,
+        "cost": 13.600000000000001
+      },
+      "train": {
+        "n": 1,
+        "fail": 1,
+        "cost": 1158.6
+      }
+    },
+    "fail_by_class": {
+      "timeout": 1,
+      "oom": 2,
+      "format": 1
+    },
+    "ep": {
+      "llama-skin-7b": {
+        "calls": 5,
+        "err": 2
+      },
+      "savant-llm": {
+        "calls": 4,
+        "err": 0
+      },
+      "council-llm": {
+        "calls": 2,
+        "err": 0
+      },
+      "llama-7b": {
+        "calls": 6,
+        "err": 0
+      }
+    }
+  },
+  {
+    "run_id": "run-025",
+    "env_class": "firecracker",
+    "steps": 109,
+    "cost_s": 34505.8,
+    "poll_s": 9720.2,
+    "wasted_s": 3549.7,
+    "by_cat": {
+      "test": {
+        "n": 11,
+        "fail": 0,
+        "cost": 759.4000000000002
+      },
+      "eval": {
+        "n": 15,
+        "fail": 7,
+        "cost": 7464.199999999999
+      },
+      "poll": {
+        "n": 30,
+        "fail": 0,
+        "cost": 9720.2
+      },
+      "inspect": {
+        "n": 19,
+        "fail": 0,
+        "cost": 105.0
+      },
+      "git": {
+        "n": 9,
+        "fail": 0,
+        "cost": 38.0
+      },
+      "analyze": {
+        "n": 10,
+        "fail": 0,
+        "cost": 185.20000000000002
+      },
+      "orchestrate": {
+        "n": 4,
+        "fail": 0,
+        "cost": 12296.7
+      },
+      "build": {
+        "n": 10,
+        "fail": 0,
+        "cost": 1562.8999999999999
+      },
+      "train": {
+        "n": 1,
+        "fail": 0,
+        "cost": 2374.2
+      }
+    },
+    "fail_by_class": {
+      "format": 7
+    },
+    "ep": {
+      "council-llm": {
+        "calls": 11,
+        "err": 3
+      },
+      "llama-skin-7b": {
+        "calls": 2,
+        "err": 2
+      },
+      "llama-7b": {
+        "calls": 5,
+        "err": 2
+      },
+      "savant-llm": {
+        "calls": 1,
+        "err": 0
+      }
+    }
+  },
+  {
+    "run_id": "run-026",
+    "env_class": "firecracker",
+    "steps": 209,
+    "cost_s": 65850.19999999998,
+    "poll_s": 21061.000000000007,
+    "wasted_s": 18146.100000000002,
+    "by_cat": {
+      "poll": {
+        "n": 70,
+        "fail": 0,
+        "cost": 21061.000000000007
+      },
+      "build": {
+        "n": 23,
+        "fail": 5,
+        "cost": 3434.7999999999997
+      },
+      "eval": {
+        "n": 21,
+        "fail": 8,
+        "cost": 9821.9
+      },
+      "orchestrate": {
+        "n": 5,
+        "fail": 2,
+        "cost": 25574.3
+      },
+      "inspect": {
+        "n": 36,
+        "fail": 1,
+        "cost": 163.79999999999995
+      },
+      "git": {
+        "n": 16,
+        "fail": 0,
+        "cost": 81.39999999999999
+      },
+      "analyze": {
+        "n": 19,
+        "fail": 1,
+        "cost": 298.4
+      },
+      "test": {
+        "n": 17,
+        "fail": 3,
+        "cost": 1226.7000000000003
+      },
+      "train": {
+        "n": 2,
+        "fail": 0,
+        "cost": 4187.9
+      }
+    },
+    "fail_by_class": {
+      "oom": 5,
+      "format": 11,
+      "timeout": 2,
+      "error": 2
+    },
+    "ep": {
+      "llama-7b": {
+        "calls": 6,
+        "err": 2
+      },
+      "savant-llm": {
+        "calls": 7,
+        "err": 3
+      },
+      "council-llm": {
+        "calls": 6,
+        "err": 2
+      },
+      "llama-skin-7b": {
+        "calls": 7,
+        "err": 3
+      }
+    }
+  },
+  {
+    "run_id": "run-027",
+    "env_class": "firecracker",
+    "steps": 108,
+    "cost_s": 33528.29999999999,
+    "poll_s": 14182.300000000001,
+    "wasted_s": 419.29999999999995,
+    "by_cat": {
+      "poll": {
+        "n": 45,
+        "fail": 0,
+        "cost": 14182.300000000001
+      },
+      "build": {
+        "n": 8,
+        "fail": 1,
+        "cost": 1060.3999999999996
+      },
+      "test": {
+        "n": 16,
+        "fail": 0,
+        "cost": 1081.5
+      },
+      "eval": {
+        "n": 7,
+        "fail": 1,
+        "cost": 3890.5
+      },
+      "orchestrate": {
+        "n": 3,
+        "fail": 0,
+        "cost": 8623.5
+      },
+      "git": {
+        "n": 5,
+        "fail": 0,
+        "cost": 30.6
+      },
+      "inspect": {
+        "n": 13,
+        "fail": 0,
+        "cost": 49.0
+      },
+      "analyze": {
+        "n": 9,
+        "fail": 1,
+        "cost": 143.70000000000002
+      },
+      "train": {
+        "n": 2,
+        "fail": 0,
+        "cost": 4466.8
+      }
+    },
+    "fail_by_class": {
+      "error": 1,
+      "oom": 1,
+      "format": 1
+    },
+    "ep": {
+      "llama-7b": {
+        "calls": 5,
+        "err": 1
+      },
+      "council-llm": {
+        "calls": 2,
+        "err": 0
+      },
+      "savant-llm": {
+        "calls": 3,
+        "err": 0
+      }
+    }
+  },
+  {
+    "run_id": "run-028",
+    "env_class": "qemu",
+    "steps": 213,
+    "cost_s": 91132.49999999996,
+    "poll_s": 21942.000000000004,
+    "wasted_s": 27554.299999999996,
+    "by_cat": {
+      "inspect": {
+        "n": 36,
+        "fail": 0,
+        "cost": 157.70000000000002
+      },
+      "build": {
+        "n": 22,
+        "fail": 2,
+        "cost": 2922.2
+      },
+      "test": {
+        "n": 19,
+        "fail": 2,
+        "cost": 1289.4
+      },
+      "poll": {
+        "n": 71,
+        "fail": 0,
+        "cost": 21942.000000000004
+      },
+      "git": {
+        "n": 10,
+        "fail": 1,
+        "cost": 50.300000000000004
+      },
+      "orchestrate": {
+        "n": 14,
+        "fail": 4,
+        "cost": 55423.200000000004
+      },
+      "eval": {
+        "n": 16,
+        "fail": 6,
+        "cost": 8915.5
+      },
+      "analyze": {
+        "n": 25,
+        "fail": 0,
+        "cost": 432.19999999999993
+      }
+    },
+    "fail_by_class": {
+      "format": 8,
+      "oom": 2,
+      "timeout": 4,
+      "error": 1
+    },
+    "ep": {
+      "council-llm": {
+        "calls": 5,
+        "err": 2
+      },
+      "savant-llm": {
+        "calls": 11,
+        "err": 1
+      },
+      "llama-skin-7b": {
+        "calls": 8,
+        "err": 6
+      },
+      "llama-7b": {
+        "calls": 6,
+        "err": 1
+      }
+    }
+  },
+  {
+    "run_id": "run-029",
+    "env_class": "cloud-hypervisor",
+    "steps": 124,
+    "cost_s": 57518.90000000001,
+    "poll_s": 11519.300000000001,
+    "wasted_s": 13483.699999999997,
+    "by_cat": {
+      "poll": {
+        "n": 34,
+        "fail": 0,
+        "cost": 11519.300000000001
+      },
+      "eval": {
+        "n": 20,
+        "fail": 7,
+        "cost": 11557.800000000003
+      },
+      "build": {
+        "n": 14,
+        "fail": 2,
+        "cost": 2450.0
+      },
+      "inspect": {
+        "n": 18,
+        "fail": 1,
+        "cost": 89.80000000000001
+      },
+      "test": {
+        "n": 14,
+        "fail": 1,
+        "cost": 968.8999999999999
+      },
+      "analyze": {
+        "n": 13,
+        "fail": 1,
+        "cost": 239.90000000000003
+      },
+      "orchestrate": {
+        "n": 5,
+        "fail": 1,
+        "cost": 26710.5
+      },
+      "train": {
+        "n": 2,
+        "fail": 1,
+        "cost": 3950.3
+      },
+      "git": {
+        "n": 4,
+        "fail": 1,
+        "cost": 32.4
+      }
+    },
+    "fail_by_class": {
+      "format": 8,
+      "error": 3,
+      "oom": 3,
+      "timeout": 1
+    },
+    "ep": {
+      "savant-llm": {
+        "calls": 9,
+        "err": 3
+      },
+      "llama-7b": {
+        "calls": 5,
+        "err": 1
+      },
+      "council-llm": {
+        "calls": 6,
+        "err": 1
+      },
+      "llama-skin-7b": {
+        "calls": 5,
+        "err": 3
+      }
+    }
+  },
+  {
+    "run_id": "run-030",
+    "env_class": "podman",
+    "steps": 176,
+    "cost_s": 89197.0,
+    "poll_s": 14161.300000000003,
+    "wasted_s": 25738.5,
+    "by_cat": {
+      "orchestrate": {
+        "n": 9,
+        "fail": 3,
+        "cost": 44150.1
+      },
+      "inspect": {
+        "n": 27,
+        "fail": 2,
+        "cost": 112.39999999999999
+      },
+      "test": {
+        "n": 12,
+        "fail": 0,
+        "cost": 843.6
+      },
+      "build": {
+        "n": 29,
+        "fail": 2,
+        "cost": 4560.6
+      },
+      "train": {
+        "n": 4,
+        "fail": 0,
+        "cost": 11019.9
+      },
+      "poll": {
+        "n": 46,
+        "fail": 0,
+        "cost": 14161.300000000003
+      },
+      "analyze": {
+        "n": 12,
+        "fail": 0,
+        "cost": 160.39999999999998
+      },
+      "git": {
+        "n": 13,
+        "fail": 1,
+        "cost": 62.2
+      },
+      "eval": {
+        "n": 24,
+        "fail": 10,
+        "cost": 14126.499999999998
+      }
+    },
+    "fail_by_class": {
+      "format": 10,
+      "timeout": 3,
+      "oom": 2,
+      "error": 3
+    },
+    "ep": {
+      "llama-7b": {
+        "calls": 12,
+        "err": 4
+      },
+      "llama-skin-7b": {
+        "calls": 11,
+        "err": 8
+      },
+      "savant-llm": {
+        "calls": 4,
+        "err": 0
+      },
+      "council-llm": {
+        "calls": 6,
+        "err": 1
+      }
+    }
+  },
+  {
+    "run_id": "run-031",
+    "env_class": "podman",
+    "steps": 121,
+    "cost_s": 35292.899999999994,
+    "poll_s": 12796.500000000004,
+    "wasted_s": 2237.8,
+    "by_cat": {
+      "poll": {
+        "n": 41,
+        "fail": 0,
+        "cost": 12796.500000000004
+      },
+      "inspect": {
+        "n": 24,
+        "fail": 0,
+        "cost": 109.60000000000001
+      },
+      "analyze": {
+        "n": 10,
+        "fail": 0,
+        "cost": 120.0
+      },
+      "test": {
+        "n": 11,
+        "fail": 0,
+        "cost": 852.9
+      },
+      "build": {
+        "n": 14,
+        "fail": 1,
+        "cost": 2459.1
+      },
+      "orchestrate": {
+        "n": 2,
+        "fail": 0,
+        "cost": 11681.8
+      },
+      "eval": {
+        "n": 15,
+        "fail": 5,
+        "cost": 7249.2
+      },
+      "git": {
+        "n": 4,
+        "fail": 0,
+        "cost": 23.8
+      }
+    },
+    "fail_by_class": {
+      "format": 5,
+      "oom": 1
+    },
+    "ep": {
+      "council-llm": {
+        "calls": 4,
+        "err": 2
+      },
+      "llama-skin-7b": {
+        "calls": 5,
+        "err": 3
+      },
+      "savant-llm": {
+        "calls": 6,
+        "err": 0
+      },
+      "llama-7b": {
+        "calls": 2,
+        "err": 0
+      }
+    }
+  },
+  {
+    "run_id": "run-032",
+    "env_class": "kata",
+    "steps": 81,
+    "cost_s": 21084.100000000002,
+    "poll_s": 7128.900000000001,
+    "wasted_s": 1558.0,
+    "by_cat": {
+      "eval": {
+        "n": 11,
+        "fail": 3,
+        "cost": 4844.3
+      },
+      "test": {
+        "n": 12,
+        "fail": 0,
+        "cost": 765.3
+      },
+      "inspect": {
+        "n": 21,
+        "fail": 0,
+        "cost": 84.4
+      },
+      "analyze": {
+        "n": 4,
+        "fail": 1,
+        "cost": 98.7
+      },
+      "poll": {
+        "n": 23,
+        "fail": 0,
+        "cost": 7128.900000000001
+      },
+      "build": {
+        "n": 7,
+        "fail": 3,
+        "cost": 1427.5
+      },
+      "orchestrate": {
+        "n": 3,
+        "fail": 0,
+        "cost": 6735.0
+      }
+    },
+    "fail_by_class": {
+      "error": 1,
+      "oom": 3,
+      "format": 3
+    },
+    "ep": {
+      "council-llm": {
+        "calls": 5,
+        "err": 0
+      },
+      "savant-llm": {
+        "calls": 5,
+        "err": 1
+      },
+      "llama-7b": {
+        "calls": 3,
+        "err": 1
+      },
+      "llama-skin-7b": {
+        "calls": 1,
+        "err": 1
+      }
+    }
+  },
+  {
+    "run_id": "run-033",
+    "env_class": "cloud-hypervisor",
+    "steps": 107,
+    "cost_s": 25702.000000000004,
+    "poll_s": 10629.1,
+    "wasted_s": 4052.4,
+    "by_cat": {
+      "poll": {
+        "n": 33,
+        "fail": 0,
+        "cost": 10629.1
+      },
+      "inspect": {
+        "n": 18,
+        "fail": 0,
+        "cost": 93.79999999999998
+      },
+      "test": {
+        "n": 10,
+        "fail": 1,
+        "cost": 779.3999999999999
+      },
+      "eval": {
+        "n": 12,
+        "fail": 3,
+        "cost": 6142.8
+      },
+      "build": {
+        "n": 16,
+        "fail": 5,
+        "cost": 2964.3
+      },
+      "analyze": {
+        "n": 7,
+        "fail": 0,
+        "cost": 82.39999999999999
+      },
+      "git": {
+        "n": 8,
+        "fail": 0,
+        "cost": 40.8
+      },
+      "train": {
+        "n": 1,
+        "fail": 1,
+        "cost": 1510.6
+      },
+      "orchestrate": {
+        "n": 2,
+        "fail": 0,
+        "cost": 3458.8
+      }
+    },
+    "fail_by_class": {
+      "oom": 6,
+      "format": 4
+    },
+    "ep": {
+      "llama-skin-7b": {
+        "calls": 5,
+        "err": 1
+      },
+      "savant-llm": {
+        "calls": 3,
+        "err": 1
+      },
+      "council-llm": {
+        "calls": 3,
+        "err": 1
+      },
+      "llama-7b": {
+        "calls": 3,
+        "err": 0
+      }
+    }
+  },
+  {
+    "run_id": "run-034",
+    "env_class": "kata",
+    "steps": 220,
+    "cost_s": 86966.80000000005,
+    "poll_s": 22351.09999999999,
+    "wasted_s": 22720.600000000002,
+    "by_cat": {
+      "analyze": {
+        "n": 19,
+        "fail": 0,
+        "cost": 286.90000000000003
+      },
+      "test": {
+        "n": 21,
+        "fail": 0,
+        "cost": 1627.2000000000003
+      },
+      "inspect": {
+        "n": 45,
+        "fail": 0,
+        "cost": 212.9
+      },
+      "build": {
+        "n": 21,
+        "fail": 1,
+        "cost": 3377.5000000000005
+      },
+      "eval": {
+        "n": 26,
+        "fail": 7,
+        "cost": 12860.199999999999
+      },
+      "poll": {
+        "n": 66,
+        "fail": 0,
+        "cost": 22351.09999999999
+      },
+      "orchestrate": {
+        "n": 10,
+        "fail": 3,
+        "cost": 41605.3
+      },
+      "git": {
+        "n": 10,
+        "fail": 0,
+        "cost": 60.9
+      },
+      "train": {
+        "n": 2,
+        "fail": 0,
+        "cost": 4584.8
+      }
+    },
+    "fail_by_class": {
+      "timeout": 3,
+      "format": 7,
+      "oom": 1
+    },
+    "ep": {
+      "savant-llm": {
+        "calls": 10,
+        "err": 3
+      },
+      "llama-7b": {
+        "calls": 12,
+        "err": 1
+      },
+      "llama-skin-7b": {
+        "calls": 9,
+        "err": 4
+      },
+      "council-llm": {
+        "calls": 5,
+        "err": 2
+      }
+    }
+  },
+  {
+    "run_id": "run-035",
+    "env_class": "kata",
+    "steps": 188,
+    "cost_s": 69176.50000000001,
+    "poll_s": 22424.399999999998,
+    "wasted_s": 11352.1,
+    "by_cat": {
+      "analyze": {
+        "n": 25,
+        "fail": 0,
+        "cost": 347.19999999999993
+      },
+      "poll": {
+        "n": 64,
+        "fail": 0,
+        "cost": 22424.399999999998
+      },
+      "eval": {
+        "n": 17,
+        "fail": 9,
+        "cost": 8537.099999999999
+      },
+      "inspect": {
+        "n": 25,
+        "fail": 0,
+        "cost": 94.89999999999998
+      },
+      "build": {
+        "n": 22,
+        "fail": 3,
+        "cost": 3456.2000000000003
+      },
+      "orchestrate": {
+        "n": 8,
+        "fail": 1,
+        "cost": 30853.5
+      },
+      "git": {
+        "n": 10,
+        "fail": 0,
+        "cost": 58.9
+      },
+      "test": {
+        "n": 15,
+        "fail": 0,
+        "cost": 1121.1
+      },
+      "train": {
+        "n": 2,
+        "fail": 0,
+        "cost": 2283.2
+      }
+    },
+    "fail_by_class": {
+      "format": 9,
+      "oom": 3,
+      "timeout": 1
+    },
+    "ep": {
+      "savant-llm": {
+        "calls": 9,
+        "err": 1
+      },
+      "council-llm": {
+        "calls": 9,
+        "err": 5
+      },
+      "llama-skin-7b": {
+        "calls": 4,
+        "err": 4
+      },
+      "llama-7b": {
+        "calls": 3,
+        "err": 0
+      }
+    }
+  },
+  {
+    "run_id": "run-036",
+    "env_class": "firecracker",
+    "steps": 177,
+    "cost_s": 61734.70000000003,
+    "poll_s": 18540.19999999999,
+    "wasted_s": 21639.1,
+    "by_cat": {
+      "inspect": {
+        "n": 43,
+        "fail": 0,
+        "cost": 192.70000000000002
+      },
+      "analyze": {
+        "n": 11,
+        "fail": 1,
+        "cost": 163.0
+      },
+      "eval": {
+        "n": 22,
+        "fail": 4,
+        "cost": 11222.599999999999
+      },
+      "train": {
+        "n": 1,
+        "fail": 0,
+        "cost": 2534.9
+      },
+      "poll": {
+        "n": 56,
+        "fail": 0,
+        "cost": 18540.19999999999
+      },
+      "build": {
+        "n": 13,
+        "fail": 1,
+        "cost": 1618.4999999999998
+      },
+      "test": {
+        "n": 21,
+        "fail": 1,
+        "cost": 1338.8999999999996
+      },
+      "orchestrate": {
+        "n": 6,
+        "fail": 3,
+        "cost": 26093.300000000003
+      },
+      "git": {
+        "n": 4,
+        "fail": 0,
+        "cost": 30.6
+      }
+    },
+    "fail_by_class": {
+      "error": 1,
+      "format": 5,
+      "oom": 1,
+      "timeout": 3
+    },
+    "ep": {
+      "llama-7b": {
+        "calls": 7,
+        "err": 1
+      },
+      "council-llm": {
+        "calls": 7,
+        "err": 2
+      },
+      "llama-skin-7b": {
+        "calls": 6,
+        "err": 2
+      },
+      "savant-llm": {
+        "calls": 8,
+        "err": 2
+      }
+    }
+  },
+  {
+    "run_id": "run-037",
+    "env_class": "firecracker",
+    "steps": 86,
+    "cost_s": 29723.100000000006,
+    "poll_s": 10145.300000000001,
+    "wasted_s": 6983.200000000001,
+    "by_cat": {
+      "poll": {
+        "n": 35,
+        "fail": 0,
+        "cost": 10145.300000000001
+      },
+      "git": {
+        "n": 6,
+        "fail": 0,
+        "cost": 35.10000000000001
+      },
+      "analyze": {
+        "n": 9,
+        "fail": 1,
+        "cost": 111.9
+      },
+      "inspect": {
+        "n": 16,
+        "fail": 0,
+        "cost": 66.1
+      },
+      "eval": {
+        "n": 1,
+        "fail": 0,
+        "cost": 859.4
+      },
+      "orchestrate": {
+        "n": 5,
+        "fail": 1,
+        "cost": 16833.6
+      },
+      "build": {
+        "n": 6,
+        "fail": 1,
+        "cost": 1143.6000000000001
+      },
+      "test": {
+        "n": 8,
+        "fail": 0,
+        "cost": 528.1
+      }
+    },
+    "fail_by_class": {
+      "error": 1,
+      "oom": 1,
+      "timeout": 1
+    },
+    "ep": {
+      "council-llm": {
+        "calls": 2,
+        "err": 0
+      },
+      "savant-llm": {
+        "calls": 3,
+        "err": 0
+      },
+      "llama-skin-7b": {
+        "calls": 1,
+        "err": 1
+      }
+    }
+  },
+  {
+    "run_id": "run-038",
+    "env_class": "cloud-hypervisor",
+    "steps": 96,
+    "cost_s": 28381.499999999996,
+    "poll_s": 9314.7,
+    "wasted_s": 2464.3,
+    "by_cat": {
+      "analyze": {
+        "n": 9,
+        "fail": 0,
+        "cost": 154.6
+      },
+      "inspect": {
+        "n": 24,
+        "fail": 1,
+        "cost": 102.0
+      },
+      "eval": {
+        "n": 10,
+        "fail": 4,
+        "cost": 5373.799999999999
+      },
+      "poll": {
+        "n": 26,
+        "fail": 0,
+        "cost": 9314.7
+      },
+      "build": {
+        "n": 11,
+        "fail": 0,
+        "cost": 2064.4
+      },
+      "test": {
+        "n": 9,
+        "fail": 0,
+        "cost": 663.6
+      },
+      "train": {
+        "n": 2,
+        "fail": 0,
+        "cost": 3723.9
+      },
+      "git": {
+        "n": 2,
+        "fail": 0,
+        "cost": 14.399999999999999
+      },
+      "orchestrate": {
+        "n": 3,
+        "fail": 0,
+        "cost": 6970.1
+      }
+    },
+    "fail_by_class": {
+      "format": 4,
+      "error": 1
+    },
+    "ep": {
+      "llama-skin-7b": {
+        "calls": 4,
+        "err": 3
+      },
+      "council-llm": {
+        "calls": 3,
+        "err": 0
+      },
+      "llama-7b": {
+        "calls": 4,
+        "err": 1
+      },
+      "savant-llm": {
+        "calls": 2,
+        "err": 0
+      }
+    }
+  },
+  {
+    "run_id": "run-039",
+    "env_class": "qemu",
+    "steps": 122,
+    "cost_s": 52585.70000000001,
+    "poll_s": 12527.000000000002,
+    "wasted_s": 18442.2,
+    "by_cat": {
+      "inspect": {
+        "n": 21,
+        "fail": 0,
+        "cost": 94.69999999999999
+      },
+      "poll": {
+        "n": 40,
+        "fail": 0,
+        "cost": 12527.000000000002
+      },
+      "eval": {
+        "n": 14,
+        "fail": 7,
+        "cost": 7374.2
+      },
+      "test": {
+        "n": 12,
+        "fail": 0,
+        "cost": 590.6999999999999
+      },
+      "analyze": {
+        "n": 10,
+        "fail": 0,
+        "cost": 223.39999999999998
+      },
+      "train": {
+        "n": 2,
+        "fail": 1,
+        "cost": 5404.9
+      },
+      "orchestrate": {
+        "n": 5,
+        "fail": 2,
+        "cost": 23923.399999999998
+      },
+      "build": {
+        "n": 12,
+        "fail": 0,
+        "cost": 2418.4
+      },
+      "git": {
+        "n": 6,
+        "fail": 0,
+        "cost": 29.0
+      }
+    },
+    "fail_by_class": {
+      "format": 7,
+      "oom": 1,
+      "timeout": 2
+    },
+    "ep": {
+      "llama-skin-7b": {
+        "calls": 8,
+        "err": 6
+      },
+      "llama-7b": {
+        "calls": 3,
+        "err": 1
+      },
+      "savant-llm": {
+        "calls": 4,
+        "err": 1
+      },
+      "council-llm": {
+        "calls": 4,
+        "err": 1
+      }
+    }
+  },
+  {
+    "run_id": "run-040",
+    "env_class": "cloud-hypervisor",
+    "steps": 211,
+    "cost_s": 78714.90000000002,
+    "poll_s": 17900.699999999997,
+    "wasted_s": 15058.0,
+    "by_cat": {
+      "poll": {
+        "n": 57,
+        "fail": 0,
+        "cost": 17900.699999999997
+      },
+      "analyze": {
+        "n": 22,
+        "fail": 0,
+        "cost": 303.0000000000001
+      },
+      "test": {
+        "n": 19,
+        "fail": 2,
+        "cost": 1478.6999999999998
+      },
+      "inspect": {
+        "n": 39,
+        "fail": 2,
+        "cost": 166.9
+      },
+      "eval": {
+        "n": 21,
+        "fail": 5,
+        "cost": 10798.499999999998
+      },
+      "build": {
+        "n": 27,
+        "fail": 3,
+        "cost": 4775.399999999999
+      },
+      "git": {
+        "n": 10,
+        "fail": 0,
+        "cost": 52.1
+      },
+      "orchestrate": {
+        "n": 12,
+        "fail": 2,
+        "cost": 35812.100000000006
+      },
+      "train": {
+        "n": 4,
+        "fail": 0,
+        "cost": 7427.5
+      }
+    },
+    "fail_by_class": {
+      "format": 7,
+      "error": 2,
+      "oom": 3,
+      "timeout": 2
+    },
+    "ep": {
+      "llama-7b": {
+        "calls": 12,
+        "err": 4
+      },
+      "council-llm": {
+        "calls": 8,
+        "err": 1
+      },
+      "llama-skin-7b": {
+        "calls": 8,
+        "err": 1
+      },
+      "savant-llm": {
+        "calls": 5,
+        "err": 1
+      }
+    }
+  },
+  {
+    "run_id": "run-041",
+    "env_class": "firecracker",
+    "steps": 234,
+    "cost_s": 79066.99999999999,
+    "poll_s": 23889.8,
+    "wasted_s": 6087.600000000001,
+    "by_cat": {
+      "analyze": {
+        "n": 15,
+        "fail": 1,
+        "cost": 271.8
+      },
+      "inspect": {
+        "n": 39,
+        "fail": 0,
+        "cost": 186.7
+      },
+      "test": {
+        "n": 24,
+        "fail": 1,
+        "cost": 1513.9000000000003
+      },
+      "poll": {
+        "n": 78,
+        "fail": 0,
+        "cost": 23889.8
+      },
+      "build": {
+        "n": 31,
+        "fail": 5,
+        "cost": 4703.000000000001
+      },
+      "orchestrate": {
+        "n": 6,
+        "fail": 0,
+        "cost": 30255.000000000004
+      },
+      "train": {
+        "n": 2,
+        "fail": 0,
+        "cost": 4695.1
+      },
+      "eval": {
+        "n": 26,
+        "fail": 9,
+        "cost": 13504.800000000001
+      },
+      "git": {
+        "n": 13,
+        "fail": 0,
+        "cost": 46.9
+      }
+    },
+    "fail_by_class": {
+      "format": 10,
+      "error": 1,
+      "oom": 5
+    },
+    "ep": {
+      "savant-llm": {
+        "calls": 9,
+        "err": 3
+      },
+      "llama-7b": {
+        "calls": 9,
+        "err": 2
+      },
+      "council-llm": {
+        "calls": 10,
+        "err": 3
+      },
+      "llama-skin-7b": {
+        "calls": 4,
+        "err": 1
+      }
+    }
+  },
+  {
+    "run_id": "run-042",
+    "env_class": "qemu",
+    "steps": 206,
+    "cost_s": 81936.59999999996,
+    "poll_s": 20429.899999999998,
+    "wasted_s": 16966.8,
+    "by_cat": {
+      "poll": {
+        "n": 59,
+        "fail": 0,
+        "cost": 20429.899999999998
+      },
+      "eval": {
+        "n": 26,
+        "fail": 7,
+        "cost": 12639.500000000002
+      },
+      "inspect": {
+        "n": 36,
+        "fail": 2,
+        "cost": 149.60000000000002
+      },
+      "git": {
+        "n": 10,
+        "fail": 1,
+        "cost": 72.5
+      },
+      "analyze": {
+        "n": 20,
+        "fail": 0,
+        "cost": 367.4999999999999
+      },
+      "test": {
+        "n": 22,
+        "fail": 3,
+        "cost": 1314.6999999999998
+      },
+      "build": {
+        "n": 23,
+        "fail": 3,
+        "cost": 3538.9
+      },
+      "orchestrate": {
+        "n": 10,
+        "fail": 2,
+        "cost": 43423.99999999999
+      }
+    },
+    "fail_by_class": {
+      "error": 3,
+      "format": 10,
+      "oom": 3,
+      "timeout": 2
+    },
+    "ep": {
+      "llama-7b": {
+        "calls": 9,
+        "err": 3
+      },
+      "council-llm": {
+        "calls": 11,
+        "err": 2
+      },
+      "llama-skin-7b": {
+        "calls": 13,
+        "err": 4
+      },
+      "savant-llm": {
+        "calls": 3,
+        "err": 0
+      }
+    }
+  },
+  {
+    "run_id": "run-043",
+    "env_class": "firecracker",
+    "steps": 229,
+    "cost_s": 71287.50000000001,
+    "poll_s": 19116.600000000002,
+    "wasted_s": 10383.7,
+    "by_cat": {
+      "inspect": {
+        "n": 50,
+        "fail": 0,
+        "cost": 243.90000000000006
+      },
+      "git": {
+        "n": 19,
+        "fail": 0,
+        "cost": 107.19999999999999
+      },
+      "test": {
+        "n": 18,
+        "fail": 1,
+        "cost": 1323.8999999999999
+      },
+      "poll": {
+        "n": 58,
+        "fail": 0,
+        "cost": 19116.600000000002
+      },
+      "build": {
+        "n": 35,
+        "fail": 3,
+        "cost": 4911.4
+      },
+      "analyze": {
+        "n": 13,
+        "fail": 0,
+        "cost": 213.5
+      },
+      "eval": {
+        "n": 27,
+        "fail": 7,
+        "cost": 12473.700000000003
+      },
+      "orchestrate": {
+        "n": 7,
+        "fail": 1,
+        "cost": 29229.599999999995
+      },
+      "train": {
+        "n": 2,
+        "fail": 0,
+        "cost": 3667.7
+      }
+    },
+    "fail_by_class": {
+      "format": 8,
+      "oom": 3,
+      "timeout": 1
+    },
+    "ep": {
+      "llama-skin-7b": {
+        "calls": 5,
+        "err": 1
+      },
+      "savant-llm": {
+        "calls": 14,
+        "err": 3
+      },
+      "council-llm": {
+        "calls": 8,
+        "err": 2
+      },
+      "llama-7b": {
+        "calls": 7,
+        "err": 2
+      }
+    }
+  },
+  {
+    "run_id": "run-044",
+    "env_class": "firecracker",
+    "steps": 158,
+    "cost_s": 64951.9,
+    "poll_s": 16081.399999999996,
+    "wasted_s": 15062.300000000001,
+    "by_cat": {
+      "eval": {
+        "n": 19,
+        "fail": 3,
+        "cost": 8613.0
+      },
+      "build": {
+        "n": 25,
+        "fail": 2,
+        "cost": 3840.7
+      },
+      "test": {
+        "n": 12,
+        "fail": 0,
+        "cost": 877.6000000000001
+      },
+      "inspect": {
+        "n": 23,
+        "fail": 0,
+        "cost": 94.2
+      },
+      "poll": {
+        "n": 50,
+        "fail": 0,
+        "cost": 16081.399999999996
+      },
+      "analyze": {
+        "n": 12,
+        "fail": 2,
+        "cost": 195.1
+      },
+      "git": {
+        "n": 9,
+        "fail": 0,
+        "cost": 38.400000000000006
+      },
+      "train": {
+        "n": 3,
+        "fail": 0,
+        "cost": 5604.6
+      },
+      "orchestrate": {
+        "n": 5,
+        "fail": 2,
+        "cost": 29606.9
+      }
+    },
+    "fail_by_class": {
+      "format": 3,
+      "timeout": 2,
+      "error": 2,
+      "oom": 2
+    },
+    "ep": {
+      "llama-skin-7b": {
+        "calls": 8,
+        "err": 3
+      },
+      "savant-llm": {
+        "calls": 6,
+        "err": 0
+      },
+      "llama-7b": {
+        "calls": 6,
+        "err": 0
+      },
+      "council-llm": {
+        "calls": 4,
+        "err": 2
+      }
+    }
+  },
+  {
+    "run_id": "run-045",
+    "env_class": "docker",
+    "steps": 162,
+    "cost_s": 45683.09999999999,
+    "poll_s": 16909.6,
+    "wasted_s": 4041.3,
+    "by_cat": {
+      "build": {
+        "n": 19,
+        "fail": 2,
+        "cost": 3451.5999999999995
+      },
+      "git": {
+        "n": 13,
+        "fail": 0,
+        "cost": 68.8
+      },
+      "test": {
+        "n": 12,
+        "fail": 1,
+        "cost": 653.8000000000001
+      },
+      "inspect": {
+        "n": 30,
+        "fail": 1,
+        "cost": 131.8
+      },
+      "eval": {
+        "n": 18,
+        "fail": 8,
+        "cost": 7446.499999999998
+      },
+      "poll": {
+        "n": 55,
+        "fail": 0,
+        "cost": 16909.6
+      },
+      "analyze": {
+        "n": 10,
+        "fail": 0,
+        "cost": 163.1
+      },
+      "orchestrate": {
+        "n": 4,
+        "fail": 0,
+        "cost": 13782.899999999998
+      },
+      "train": {
+        "n": 1,
+        "fail": 0,
+        "cost": 3075.0
+      }
+    },
+    "fail_by_class": {
+      "format": 9,
+      "oom": 2,
+      "error": 1
+    },
+    "ep": {
+      "llama-skin-7b": {
+        "calls": 7,
+        "err": 4
+      },
+      "council-llm": {
+        "calls": 6,
+        "err": 1
+      },
+      "llama-7b": {
+        "calls": 4,
+        "err": 2
+      },
+      "savant-llm": {
+        "calls": 5,
+        "err": 1
+      }
+    }
+  },
+  {
+    "run_id": "run-046",
+    "env_class": "podman",
+    "steps": 186,
+    "cost_s": 65940.9,
+    "poll_s": 15529.799999999997,
+    "wasted_s": 24182.100000000006,
+    "by_cat": {
+      "poll": {
+        "n": 55,
+        "fail": 0,
+        "cost": 15529.799999999997
+      },
+      "eval": {
+        "n": 29,
+        "fail": 8,
+        "cost": 13730.400000000001
+      },
+      "build": {
+        "n": 21,
+        "fail": 7,
+        "cost": 3209.7999999999997
+      },
+      "git": {
+        "n": 11,
+        "fail": 1,
+        "cost": 43.70000000000001
+      },
+      "inspect": {
+        "n": 27,
+        "fail": 0,
+        "cost": 110.89999999999999
+      },
+      "test": {
+        "n": 22,
+        "fail": 2,
+        "cost": 1441.6
+      },
+      "orchestrate": {
+        "n": 6,
+        "fail": 3,
+        "cost": 24938.1
+      },
+      "train": {
+        "n": 3,
+        "fail": 0,
+        "cost": 6722.4
+      },
+      "analyze": {
+        "n": 12,
+        "fail": 1,
+        "cost": 214.2
+      }
+    },
+    "fail_by_class": {
+      "format": 10,
+      "oom": 7,
+      "error": 2,
+      "timeout": 3
+    },
+    "ep": {
+      "llama-skin-7b": {
+        "calls": 9,
+        "err": 4
+      },
+      "llama-7b": {
+        "calls": 10,
+        "err": 2
+      },
+      "council-llm": {
+        "calls": 10,
+        "err": 2
+      },
+      "savant-llm": {
+        "calls": 6,
+        "err": 3
+      }
+    }
+  },
+  {
+    "run_id": "run-047",
+    "env_class": "firecracker",
+    "steps": 179,
+    "cost_s": 72168.60000000003,
+    "poll_s": 21024.999999999996,
+    "wasted_s": 15916.100000000002,
+    "by_cat": {
+      "poll": {
+        "n": 60,
+        "fail": 0,
+        "cost": 21024.999999999996
+      },
+      "inspect": {
+        "n": 35,
+        "fail": 0,
+        "cost": 161.10000000000002
+      },
+      "analyze": {
+        "n": 13,
+        "fail": 0,
+        "cost": 228.4
+      },
+      "git": {
+        "n": 5,
+        "fail": 0,
+        "cost": 37.5
+      },
+      "test": {
+        "n": 13,
+        "fail": 1,
+        "cost": 857.0
+      },
+      "eval": {
+        "n": 21,
+        "fail": 6,
+        "cost": 9156.500000000002
+      },
+      "build": {
+        "n": 21,
+        "fail": 2,
+        "cost": 3615.8
+      },
+      "orchestrate": {
+        "n": 9,
+        "fail": 2,
+        "cost": 32842.7
+      },
+      "train": {
+        "n": 2,
+        "fail": 0,
+        "cost": 4244.6
+      }
+    },
+    "fail_by_class": {
+      "oom": 2,
+      "timeout": 2,
+      "format": 7
+    },
+    "ep": {
+      "council-llm": {
+        "calls": 14,
+        "err": 5
+      },
+      "llama-7b": {
+        "calls": 8,
+        "err": 1
+      },
+      "savant-llm": {
+        "calls": 2,
+        "err": 0
+      },
+      "llama-skin-7b": {
+        "calls": 6,
+        "err": 2
+      }
+    }
+  },
+  {
+    "run_id": "run-048",
+    "env_class": "podman",
+    "steps": 189,
+    "cost_s": 52979.79999999998,
+    "poll_s": 15419.199999999999,
+    "wasted_s": 9115.699999999999,
+    "by_cat": {
+      "inspect": {
+        "n": 35,
+        "fail": 2,
+        "cost": 171.6999999999999
+      },
+      "eval": {
+        "n": 24,
+        "fail": 5,
+        "cost": 10736.199999999999
+      },
+      "analyze": {
+        "n": 19,
+        "fail": 0,
+        "cost": 319.79999999999995
+      },
+      "git": {
+        "n": 15,
+        "fail": 0,
+        "cost": 79.3
+      },
+      "poll": {
+        "n": 50,
+        "fail": 0,
+        "cost": 15419.199999999999
+      },
+      "build": {
+        "n": 21,
+        "fail": 2,
+        "cost": 3076.7
+      },
+      "test": {
+        "n": 20,
+        "fail": 0,
+        "cost": 1240.7
+      },
+      "orchestrate": {
+        "n": 4,
+        "fail": 1,
+        "cost": 20493.7
+      },
+      "train": {
+        "n": 1,
+        "fail": 0,
+        "cost": 1442.5
+      }
+    },
+    "fail_by_class": {
+      "error": 2,
+      "timeout": 1,
+      "oom": 2,
+      "format": 5
+    },
+    "ep": {
+      "council-llm": {
+        "calls": 7,
+        "err": 1
+      },
+      "savant-llm": {
+        "calls": 5,
+        "err": 1
+      },
+      "llama-skin-7b": {
+        "calls": 8,
+        "err": 2
+      },
+      "llama-7b": {
+        "calls": 8,
+        "err": 2
+      }
+    }
+  },
+  {
+    "run_id": "run-049",
+    "env_class": "firecracker",
+    "steps": 121,
+    "cost_s": 39024.700000000004,
+    "poll_s": 9794.0,
+    "wasted_s": 8503.9,
+    "by_cat": {
+      "poll": {
+        "n": 38,
+        "fail": 0,
+        "cost": 9794.0
+      },
+      "analyze": {
+        "n": 9,
+        "fail": 0,
+        "cost": 161.59999999999997
+      },
+      "orchestrate": {
+        "n": 3,
+        "fail": 1,
+        "cost": 17030.0
+      },
+      "test": {
+        "n": 12,
+        "fail": 0,
+        "cost": 905.1999999999998
+      },
+      "build": {
+        "n": 17,
+        "fail": 1,
+        "cost": 2715.3999999999996
+      },
+      "inspect": {
+        "n": 18,
+        "fail": 0,
+        "cost": 89.2
+      },
+      "eval": {
+        "n": 17,
+        "fail": 4,
+        "cost": 8288.1
+      },
+      "git": {
+        "n": 7,
+        "fail": 0,
+        "cost": 41.2
+      }
+    },
+    "fail_by_class": {
+      "format": 4,
+      "oom": 1,
+      "timeout": 1
+    },
+    "ep": {
+      "llama-7b": {
+        "calls": 11,
+        "err": 2
+      },
+      "llama-skin-7b": {
+        "calls": 4,
+        "err": 1
+      },
+      "council-llm": {
+        "calls": 2,
+        "err": 0
+      },
+      "savant-llm": {
+        "calls": 3,
+        "err": 2
+      }
+    }
+  }
+]

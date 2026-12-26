@@ -1,0 +1,59 @@
+{
+  "runs": 50,
+  "steps": 7889,
+  "waste_fraction": {
+    "mean": 0.191,
+    "p10": 0.073,
+    "p90": 0.342
+  },
+  "poll_fraction": {
+    "mean": 0.277,
+    "p10": 0.191,
+    "p90": 0.37
+  },
+  "cat_fail_rate": {
+    "eval": 0.315,
+    "orchestrate": 0.214,
+    "build": 0.118,
+    "train": 0.078,
+    "test": 0.045,
+    "analyze": 0.024,
+    "git": 0.019,
+    "inspect": 0.014,
+    "poll": 0.0
+  },
+  "cat_cost": {
+    "build": 149252.0,
+    "inspect": 6209.0,
+    "poll": 770399.0,
+    "git": 2257.0,
+    "orchestrate": 1333641.0,
+    "analyze": 10669.0,
+    "test": 48596.0,
+    "eval": 449599.0,
+    "train": 188341.0
+  },
+  "fail_class_per_100_steps": {
+    "oom": 1.483,
+    "timeout": 0.862,
+    "format": 4.094,
+    "error": 0.545,
+    "fail": 0.0
+  },
+  "endpoint_error_rate": {
+    "llama-skin-7b": 0.497,
+    "council-llm": 0.249,
+    "savant-llm": 0.209,
+    "llama-7b": 0.195
+  },
+  "env_classes": {
+    "cloud-hypervisor": 6,
+    "podman": 5,
+    "docker": 7,
+    "qemu": 5,
+    "firecracker": 16,
+    "kata": 5,
+    "wasm": 1,
+    "gvisor": 5
+  }
+}

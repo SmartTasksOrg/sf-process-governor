@@ -1,0 +1,30 @@
+{
+  "runs": 50,
+  "steps": 7889,
+  "poll_s": 770398.8999999999,
+  "by_class": {
+    "oom": 117,
+    "timeout": 68,
+    "format": 323,
+    "error": 43
+  },
+  "ep_calls": 1240,
+  "ep_err": 195,
+  "injected_rates": {
+    "poll": 0.0,
+    "inspect": 0.01,
+    "analyze": 0.03,
+    "git": 0.01,
+    "test": 0.05,
+    "build": 0.12,
+    "eval": 0.2,
+    "orchestrate": 0.08,
+    "train": 0.1
+  },
+  "endpoint_err": {
+    "llama-skin-7b": 0.4,
+    "council-llm": 0.1,
+    "llama-7b": 0.05,
+    "savant-llm": 0.08
+  }
+}

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sf-process-governor"
+version = "0.2.0"
+description = "Resource-aware, self-healing, learning process mechanics for the SmartFamily agent fleet (IAIso Layer 0)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+keywords = ["agent", "governor", "telemetry", "self-healing", "fleet", "iaiso", "smartfamily"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: Apache Software License",
+  "Operating System :: OS Independent",
+  "Topic :: System :: Monitoring",
+  "Intended Audience :: Developers",
+]
+dependencies = []
+
+[project.optional-dependencies]
+nats = ["nats-py>=2.0"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+sf-process-governor = "sf_process.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/SmartTasksOrg/sf-process-governor"
+Source = "https://github.com/SmartTasksOrg/sf-process-governor"
+
+[tool.hatch.build.targets.wheel]
+packages = ["sf_process"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"sf_process/seed_learnings.jsonl" = "sf_process/seed_learnings.jsonl"
+
+[tool.hatch.build.targets.sdist]
+include = ["sf_process", "tests", "ports", "run_corpus", "README.md", "SPEC.md", "LICENSE", "pyproject.toml", ".smart.json"]
