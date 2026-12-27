@@ -1,4 +1,4 @@
-"""sf_process — resource-aware, self-healing, learning process mechanics for the SF agent fleet.
+﻿"""sf_process â€” resource-aware, self-healing, learning process mechanics for the SF agent fleet.
 
 Attaches to any environment (VM / container / wasm) through the IAIso Layer 0 governor's plugin
 hooks, or runs standalone. Five mechanics: a decision gate, process-pressure generation, self-heal,
@@ -21,4 +21,4 @@ __all__ = ["classify", "decide", "classify_error", "recover", "HostState",
            "envelope", "subject", "HAVE_NATS",
            "reduce_telemetry", "read_jsonl", "write_package", "FleetUpdate",
            "ProcessGovernor", "register"]
-__version__ = "0.2.0"
+__version__ = "0.2.1"

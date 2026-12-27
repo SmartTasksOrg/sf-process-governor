@@ -1,85 +1,81 @@
-# sf-process-governor
+# sf-process-governor — resource-aware, self-healing governor for agent fleets (OOM, timeouts, poll-waste)
 
-Resource-aware, self-healing, learning **process mechanics** for the SmartFamily agent fleet.
-Plugs into the IAIso Layer 0 governor, or runs standalone in any environment (VM · container · wasm).
+**Generate pressure from real process events (OOM, timeouts, polling), smoke-test before expensive runs, and learn the fix.**
 
-It turns the ad-hoc firefighting of a real agent run into five repeatable mechanics:
-
-1. **Decision gate** — every step is `RUN` / `SMOKE_FIRST` / `DEFER` / `STOP`, so expensive work runs
-   a cheap check first and heavy work defers under pressure.
-2. **Pressure generation** — a `[0,1]` signal derived from how the *work* is going (errors, OOMs,
-   timeouts, polling, resource overshoot), orthogonal to hardware PSI, that the out-of-process
-   governor can act on.
-3. **Self-healing** — typed errors (`oom`, `timeout`, `anchor_fail`, `threshold`, `dependency`,
-   `format`, `poll`) map to mechanical recovery actions.
-4. **Learning** — remembers which fix worked for which error+context, suggests it next time, and
-   calibrates gate values (e.g. TTLs) from measured history. Persisted as JSONL.
-5. **Goal metrics** — per-goal efficiency, wasted-compute fraction, cost-per-success, and a fleet
-   roll-up that names where to add a gate first.
-
-…and it **streams all of that as telemetry** on NATS subjects (`sf.tel.<kind>.<env_class>.<pack>.<agent>`)
-so the local **bigmac** aggregator can pull it, reduce it fleet-wide, and ship an updated package
-(`seed_learnings.jsonl` + `fleet_policy.json`) back to every agent, LLM endpoint and specialized
-pack. The loop closes: run → telemetry → bigmac → package → run.
-
-## Why
-
-Built from a real SmartFamily run (183 steps, ~4.4 h) in a frontier-AI VM that **already used IAIso
-in-process** yet still lost work to OOM kills, a 7,200 s timeout and 4.4 h of poll loops — because
-those are process/resource/lifecycle events an in-process limiter can't see. Replaying that run
-through these mechanics scores **1.4% efficiency** and flags every costly step. Full story and math
-in [`SPEC.md`](SPEC.md).
-
-## Quick start
-
-```bash
-# validate + see the replay (now shows the bigmac telemetry loop too)
-python3 -I tests/test_sf_process.py     # 38 checks
-python3 -I demo.py                      # replays the run + emits telemetry + builds a fleet package
-
-# wire into the Layer 0 governor
-./apply.sh /path/to/iaiso-governor      # installs plugin, runs both test suites
-
-# bigmac: pull telemetry and write the updated fleet package
-python3 -I bigmac.py --file /var/sf/tel.jsonl --out ./fleet_package           # no NATS needed
-python3 -I bigmac.py --nats nats://127.0.0.1:4222 --subject 'sf.tel.>' --out ./fleet_package
+```
+pip install sf-process-governor        # one command · imports out of the box
 ```
 
-Turn telemetry on by env (no code change):
+Keywords: agent OOM · runaway timeout · wasted compute · smoke test before expensive eval · resource-aware scheduling · self-healing agents · fleet efficiency · process governance.
 
-```bash
-export SF_NATS_URL=nats://127.0.0.1:4222   # stream to NATS for bigmac (needs nats-py)
-export SF_TEL_FILE=/var/sf/tel.jsonl       # JSONL fallback/mirror (always safe)
-export SF_ENV_CLASS=firecracker            # label telemetry with the runtime
-export SF_FLEET_POLICY=/var/sf/fleet_policy.json   # apply bigmac's calibrated package
-```
+🏛 **Maps to:** NIST SC/SI · ISO 27001 A.8 · EU AI Act Art.15 — supporting technical controls + audit evidence, **not** a compliance product (see COMPLIANCE-CROSSWALK.md; not legal advice).
 
-Standalone:
+---
+
+## 🔎 Symptoms you may be seeing
+
+- Agents **burn hours in poll/wait loops** and in evals that fail 0/24 after ten minutes.
+- **OOM kills and multi-hour timeouts** recur and nothing escalates on them.
+- Expensive jobs run **before** a cheap smoke test would have caught the defect.
+- You have **no fleet view of wasted compute** or where to gate first.
+
+## 👥 Who this is for
+
+Teams running agent fleets who are paying for runs that were doomed from the start.
+
+## ⚠️  The problem
+
+Most wasted agent spend is predictable: the eval that fails the same way, the job that OOMs, the poll loop that never ends. A governor that generates pressure from those events and smoke-tests first turns that waste into a gate.
+
+## 🔥  The risk
+
+| if this happens … | area | unchecked |
+|---|---|:--:|
+| OOM / timeout recurs | resource exhaustion | ✕ unseen |
+| expensive run before smoke | efficiency | ✕ wasted |
+| no wasted-compute metric | fleet ops | ✕ blind |
+
+## ✅  The solution
 
 ```python
-from sf_process import ProcessGovernor, HostState
-pg = ProcessGovernor(learn_path="fleet_learning.jsonl")
-d  = pg.decide("agent_eval run_r skin", env="skin", host=HostState(cpu_pressure=12))
-# d == "SMOKE_FIRST" -> run a 2-episode smoke, then re-decide with smoke_result=...
-print(pg.metrics())
+from sf_process import ProcessGovernor, PressureGenerator
+ProcessGovernor().decide("python run_full_eval.py")   # -> SMOKE_FIRST (2-episode check first)
+pg = PressureGenerator(); pg.observe("job", oom=1, timeout=1)
+pg.current("job")                                      # pressure rises from real events
 ```
 
-## Layout
+## 🔌  Snaps into your stack
+
+| you have | the one line |
+|---|---|
+| a command about to run | `ProcessGovernor().decide(cmd)` → RUN / SMOKE_FIRST / DEFER / STOP |
+| a process event | `PressureGenerator().observe(key, oom=1, timeout=1, poll_seconds=…)` |
+| fleet metrics | `ProcessGovernor().metrics()` |
+| the IAIso Layer-0 governor | drop-in `register()` plugin |
+
+## ▶  Reproduce *your* symptom in 60 seconds
 
 ```
-sf_process/
-  mechanics.py   classify() · decide() gate · classify_error()/recover() typed-error map
-  pressure.py    PressureGenerator — process telemetry -> pressure scalar
-  goals.py       GoalMetrics — per-goal efficiency / waste
-  learning.py    Learner (JSONL-persisted) + seeded() from the run
-  healer.py      SelfHealer — error -> action -> outcome
-  telemetry.py   TelemetryBus + NATS/File/Memory sinks; envelope + subject schema
-  aggregator.py  bigmac side: reduce(envelopes) -> FleetUpdate; write_package()
-  plugin.py      register() for the governor's 4 hooks; ProcessGovernor for standalone
-  seed_learnings.jsonl   9 learnings extracted from the run
-tests/test_sf_process.py   38 checks
-apply.sh · demo.py · bigmac.py · SPEC.md
+python -m pytest tests/test_symptoms.py -q
+python tests/test_symptoms.py
 ```
 
-No required third-party dependencies (NATS is optional: `pip install nats-py` to use NatsSink;
-without it the bus uses the JSONL FileSink and bigmac reads that). Python 3.10+. Apache-2.0.
+## 🔬  Proof
+
+```
+ ✓ imports out of the box
+ ✓ pressure is generated from real OOM/timeout/poll events
+ ✓ symptom tests pass — smoke-first on an expensive eval, pressure from an OOM
+```
+
+## 🧩 The rest of the stack — this is one control; the family is the moat
+
+| the gap this package doesn't close alone | the sibling that does |
+|---|---|
+| the Layer-0 it plugs into | **iaiso-layer0-governor** |
+| the fleet pressure view | **sf-smartfabric** |
+| per-call cost attribution | **sf-smartllmcost** |
+
+Closure is a property of the **stack** (24 installable packages + `iaiso-layer0-governor`, the out-of-process Layer-0 enforcer) plus the infra you run (egress proxy, the hypervisor/KVM host) — not of any single package.
+
+Part of the IAIso / Smart family. Apache-2.0.
