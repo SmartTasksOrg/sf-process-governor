@@ -1,10 +1,10 @@
-[build-system]
+﻿[build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
 name = "sf-process-governor"
-version = "0.2.0"
+version = "0.2.1"
 description = "Resource-aware, self-healing, learning process mechanics for the SmartFamily agent fleet (IAIso Layer 0)."
 readme = "README.md"
 requires-python = ">=3.9"
