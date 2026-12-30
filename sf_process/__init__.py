@@ -21,4 +21,4 @@ __all__ = ["classify", "decide", "classify_error", "recover", "HostState",
            "envelope", "subject", "HAVE_NATS",
            "reduce_telemetry", "read_jsonl", "write_package", "FleetUpdate",
            "ProcessGovernor", "register"]
-__version__ = "0.2.1"
+__version__ = "0.3.0"

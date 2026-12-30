@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "sf-process-governor"
-version = "0.3.0"
+dynamic = ["version"]   # read from sf_process/__init__.py — single source of truth
 description = "Resource-aware, self-healing, learning process mechanics for the SmartFamily agent fleet (IAIso Layer 0)."
 readme = "README.md"
 requires-python = ">=3.9"
@@ -29,6 +29,9 @@ sf-process-governor = "sf_process.cli:main"
 [project.urls]
 Homepage = "https://github.com/SmartTasksOrg/sf-process-governor"
 Source = "https://github.com/SmartTasksOrg/sf-process-governor"
+
+[tool.hatch.version]
+path = "sf_process/__init__.py"
 
 [tool.hatch.build.targets.wheel]
 packages = ["sf_process"]
