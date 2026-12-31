@@ -44,6 +44,17 @@ pg = PressureGenerator(); pg.observe("job", oom=1, timeout=1)
 pg.current("job")                                      # pressure rises from real events
 ```
 
+Since **0.3.0**, pressure also comes from the *physical* envelope — power and thermal. Pass
+`power_ratio` / `thermal_ratio` (fraction of the cap in use; only the amount over 1.0 adds pressure),
+or read them from the host with `physical_ratios(power_cap_w, thermal_ceiling_c)` (hwmon / thermal /
+NVML, degrading to zero where unreadable):
+
+```python
+from sf_process import physical_ratios
+p, t = physical_ratios(power_cap_w=250, thermal_ceiling_c=90)
+pg.observe("job", power_ratio=p, thermal_ratio=t)     # a node drawing over its power/thermal cap adds pressure
+```
+
 ## 🔌  Snaps into your stack
 
 | you have | the one line |

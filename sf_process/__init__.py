@@ -5,7 +5,7 @@ hooks, or runs standalone. Five mechanics: a decision gate, process-pressure gen
 a learning loop, and goal/efficiency metrics."""
 from .mechanics import (classify, decide, classify_error, recover,
                         HostState, RUN, SMOKE_FIRST, DEFER, STOP)
-from .pressure import PressureGenerator
+from .pressure import PressureGenerator, physical_ratios
 from .goals import GoalMetrics
 from .learning import Learner, seeded
 from .healer import SelfHealer
@@ -16,7 +16,7 @@ from .plugin import ProcessGovernor, register
 
 __all__ = ["classify", "decide", "classify_error", "recover", "HostState",
            "RUN", "SMOKE_FIRST", "DEFER", "STOP",
-           "PressureGenerator", "GoalMetrics", "Learner", "seeded", "SelfHealer",
+           "PressureGenerator", "physical_ratios", "GoalMetrics", "Learner", "seeded", "SelfHealer",
            "TelemetryBus", "MemorySink", "FileSink", "NatsSink", "build_bus",
            "envelope", "subject", "HAVE_NATS",
            "reduce_telemetry", "read_jsonl", "write_package", "FleetUpdate",
