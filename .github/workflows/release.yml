@@ -102,6 +102,8 @@ jobs:
       - name: Upload only the distributions
         run: rm -f dist/SHA256SUMS
       - uses: pypa/gh-action-pypi-publish@dc37677b2e1c63e2034f94d8a5b11f265b73ba33  # v1.14.2, read 2026-10-08
+        with:
+          skip-existing: true   # a re-tag or rerun of an already-published version skips, not fails
         # attestations are on by default when Trusted Publishing is used
 
   github-release:
